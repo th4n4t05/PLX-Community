@@ -57,6 +57,18 @@ Use a fresh dedicated Linux VM with Docker Engine, Compose v2 and Python 3.11+. 
 
 **PolyForm Noncommercial 1.0.0** — SPDX: `PolyForm-Noncommercial-1.0.0`.
 
-FR : Le code original de PLX Community est mis à disposition sous cette licence. Utilisation, modifications, améliorations et redistribution sont autorisées pour les finalités permises par la licence, notamment non commerciales. L'exploitation commerciale hors des finalités expressément permises nécessite une autorisation distincte des titulaires des droits concernés. Conserver le [texte officiel](LICENSE) ou son URL et les mentions obligatoires du fichier [NOTICE](NOTICE). Les contributions sont les bienvenues. Les éléments tiers conservent leurs propres licences ; aucun droit sur les marques Plex ou sur des ressources tierces non autorisées n'est accordé. Ce projet est à source accessible, non commercial, et non open source au sens de l'OSI.
+### Français
 
-EN: Original PLX Community code is available under this licence. Use, modification and redistribution are permitted for the purposes allowed by its terms, including noncommercial purposes. Commercial exploitation outside those purposes requires separate permission from the relevant rights holders. Preserve the [official terms](LICENSE) or their URL and the required notices in [NOTICE](NOTICE). Contributions are welcome. Third-party components retain their own licences; no rights in Plex marks or uncleared third-party assets are granted. This is noncommercial source-available software, not OSI-approved open source. The official licence text governs.
+PLX Community Edition est un projet communautaire indépendant, non affilié à Plex. Les marques et ressources appartenant à des tiers restent la propriété de leurs titulaires respectifs et sont soumises à leurs propres conditions d'utilisation.
+
+Le code source original de PLX Community Edition est mis à disposition sous la licence PolyForm Noncommercial 1.0.0. Chacun peut l'utiliser, le modifier, l'améliorer et le redistribuer à des fins non commerciales, conformément aux conditions de la licence. Les contributions de la communauté sont les bienvenues.
+
+Toute exploitation commerciale non prévue par la licence nécessite une autorisation distincte des titulaires des droits concernés. Le [texte officiel de la licence](LICENSE) ou son URL ainsi que les mentions obligatoires du fichier [NOTICE](NOTICE) doivent accompagner les copies redistribuées.
+
+### English
+
+PLX Community Edition is an independent community project, not affiliated with Plex. Third-party trademarks and resources remain the property of their respective owners and are subject to their own terms of use.
+
+The original PLX Community Edition source code is made available under the PolyForm Noncommercial 1.0.0 License. Anyone may use, modify, improve and redistribute it for noncommercial purposes, in accordance with the licence terms. Community contributions are welcome.
+
+Commercial exploitation not permitted by the licence requires separate permission from the relevant rights holders. Redistributed copies must include the [official licence terms](LICENSE) or their URL and the required notices in [NOTICE](NOTICE).
