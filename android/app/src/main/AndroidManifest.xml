@@ -1,0 +1,15 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <application android:label="PLX Community" android:name=".PlxApplication" android:allowBackup="false" android:localeConfig="@xml/plx_locales" android:usesCleartextTraffic="false" android:theme="@android:style/Theme.Material.NoActionBar" android:icon="@mipmap/plx_launcher" android:roundIcon="@mipmap/plx_launcher">
+        <activity android:name=".MainActivity" android:exported="false" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|keyboardHidden">
+        </activity>
+        <activity android:name=".SetupActivity" android:exported="true">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity>
+        <service android:name=".NoticeJob" android:permission="android.permission.BIND_JOB_SERVICE" android:exported="false" />
+        <provider android:name=".UpdateProvider" android:authorities="org.plx.community.update" android:exported="false" android:grantUriPermissions="true" />
+    </application>
+</manifest>

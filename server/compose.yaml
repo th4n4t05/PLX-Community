@@ -1,0 +1,68 @@
+name: plx-community
+x-runtime: &runtime
+  image: plx-community:2.0-preview3
+  restart: unless-stopped
+  init: true
+  user: '10001:10001'
+  read_only: true
+  tmpfs: ['/tmp:rw,noexec,nosuid,size=64m,mode=1777']
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  pids_limit: 100
+  logging:
+    driver: json-file
+    options: {max-size: '5m', max-file: '3'}
+x-environment: &environment
+  PLX_SECRET_FILE: /run/plx/django_key
+  PLX_DB_PATH: /data/plx.db
+  PLX_TIME_ZONE: ${PLX_TIME_ZONE:-UTC}
+  PLX_LIBRARY_FILMS: ${PLX_LIBRARY_FILMS:-}
+  PLX_LIBRARY_SERIES: ${PLX_LIBRARY_SERIES:-}
+  PLX_LIBRARY_ANIME: ${PLX_LIBRARY_ANIME:-}
+  PLX_LIBRARY_MANGA: ${PLX_LIBRARY_MANGA:-}
+services:
+  web:
+    <<: *runtime
+    build: .
+    ports: ['127.0.0.1:${PLX_PORT:-8766}:8000']
+    mem_limit: 512m
+    cpus: 1.0
+    environment:
+      <<: *environment
+      DJANGO_SETTINGS_MODULE: ${PLX_WEB_SETTINGS:-plx.settings}
+      PLX_PUBLIC_HOST: ${PLX_PUBLIC_HOST:-}
+      PLX_BACKUP_DIR: /backups
+    volumes:
+      - ${PLX_DATA_ROOT:?Configure instance}/data:/data
+      - ${PLX_DATA_ROOT:?Configure instance}/backups:/backups:ro
+      - ${PLX_DATA_ROOT:?Configure instance}/secrets/django_key:/run/plx/django_key:ro
+    healthcheck:
+      test: ['CMD', 'python', '-c', "import os,urllib.request; h=os.environ.get('PLX_PUBLIC_HOST'); req=urllib.request.Request('http://127.0.0.1:8000/login/',headers={'Host':h,'X-Forwarded-Proto':'https'} if h else {}); assert urllib.request.urlopen(req,timeout=3).status==200"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+  sync:
+    <<: *runtime
+    command: ['python', 'manage.py', 'catalog_worker']
+    mem_limit: 768m
+    cpus: 1.0
+    environment:
+      <<: *environment
+      PLX_PLEX_URL: ${PLX_PLEX_URL:?Configure Plex origin}
+    volumes:
+      - ${PLX_DATA_ROOT:?Configure instance}/data:/data
+      - ${PLX_DATA_ROOT:?Configure instance}/secrets/django_key:/run/plx/django_key:ro
+      - ${PLX_DATA_ROOT:?Configure instance}/plex-secret/token:/run/plx-plex/token:ro
+  backup:
+    <<: *runtime
+    command: ['python', 'scripts/daily_backup.py', 'worker']
+    network_mode: none
+    mem_limit: 128m
+    cpus: 0.25
+    environment:
+      PLX_DB_PATH: /data/plx.db
+      PLX_BACKUP_DIR: /backups
+    volumes:
+      - ${PLX_DATA_ROOT:?Configure instance}/data:/data:ro
+      - ${PLX_DATA_ROOT:?Configure instance}/backups:/backups

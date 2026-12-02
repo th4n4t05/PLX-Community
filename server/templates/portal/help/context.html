@@ -1,0 +1,87 @@
+{% if user.is_authenticated %}
+{% with route=request.resolver_match.url_name %}
+{% if route == 'home' %}
+{% include 'portal/help/panel.html' with help_template='portal/help/home.html' %}
+{% elif route == 'mobile_apps' %}
+{% include 'portal/help/panel.html' with help_template='portal/help/mobile_apps.html' %}
+{% elif route == 'catalogue' %}
+{% include 'portal/help/panel.html' with help_template='portal/help/catalogue.html' %}
+{% elif route == 'catalog_detail' %}
+{% include 'portal/help/panel.html' with help_template='portal/help/catalog_detail.html' %}
+{% elif route == 'new_items' %}
+{% include 'portal/help/panel.html' with help_template='portal/help/new_items.html' %}
+{% elif route == 'removed_items' %}
+{% include 'portal/help/panel.html' with help_template='portal/help/removed_items.html' %}
+{% elif route == 'history' %}
+{% include 'portal/help/panel.html' with help_template='portal/help/history.html' %}
+{% elif route == 'my_requests' %}
+{% include 'portal/help/panel.html' with help_template='portal/help/my_requests.html' %}
+{% elif route == 'community_requests' %}
+{% include 'portal/help/panel.html' with help_template='portal/help/community_requests.html' %}
+{% elif route == 'create_request' %}
+{% include 'portal/help/panel.html' with help_template='portal/help/create_request.html' %}
+{% elif route == 'my_request_detail' or route == 'community_request_detail' %}
+{% include 'portal/help/panel.html' with help_template='portal/help/my_request_detail.html' %}
+{% elif route == 'notifications' %}
+{% include 'portal/help/panel.html' with help_template='portal/help/notifications.html' %}
+{% elif route == 'account' %}
+{% include 'portal/help/panel.html' with help_template='portal/help/account.html' %}
+{% elif route == 'avatars' %}
+{% include 'portal/help/panel.html' with help_template='portal/help/avatars.html' %}
+{% elif route == 'avatar_admin' %}
+{% if user.is_superuser %}{% include 'portal/help/panel.html' with help_template='portal/help/avatar_admin.html' %}{% endif %}
+{% elif route == 'mfa' %}
+{% if user.is_superuser %}
+{% include 'portal/help/panel.html' with help_template='portal/help/recovery.html' %}
+{% endif %}
+{% elif route == 'administration' %}
+{% if user.is_superuser %}
+{% include 'portal/help/panel.html' with help_template='portal/help/administration.html' %}
+{% endif %}
+{% elif route == 'create_account' %}
+{% if user.is_superuser %}
+{% include 'portal/help/panel.html' with help_template='portal/help/create_account.html' %}
+{% endif %}
+{% elif route == 'edit_account' %}
+{% if user.is_superuser %}
+{% include 'portal/help/panel.html' with help_template='portal/help/edit_account.html' %}
+{% endif %}
+{% elif route == 'reset_password' %}
+{% if user.is_superuser %}
+{% include 'portal/help/panel.html' with help_template='portal/help/reset_password.html' %}
+{% endif %}
+{% elif route == 'catalog_admin' %}
+{% if user.is_superuser %}
+{% include 'portal/help/panel.html' with help_template='portal/help/catalog_admin.html' %}
+{% endif %}
+{% elif route == 'sync_conflicts' %}
+{% if user.is_superuser %}
+{% include 'portal/help/panel.html' with help_template='portal/help/sync_conflicts.html' %}
+{% endif %}
+{% elif route == 'request_admin' %}
+{% if user.is_superuser %}
+{% include 'portal/help/panel.html' with help_template='portal/help/request_admin.html' %}
+{% endif %}
+{% elif route == 'request_admin_detail' %}
+{% if user.is_superuser %}
+{% include 'portal/help/panel.html' with help_template='portal/help/request_admin_detail.html' %}
+{% endif %}
+{% elif route == 'review_matches' %}
+{% if user.is_superuser %}
+{% include 'portal/help/panel.html' with help_template='portal/help/review_matches.html' %}
+{% endif %}
+{% elif route == 'catalog_picker' %}
+{% if user.is_superuser %}
+{% include 'portal/help/panel.html' with help_template='portal/help/catalog_picker.html' %}
+{% endif %}
+{% elif route == 'merge_picker' %}
+{% if user.is_superuser %}
+{% include 'portal/help/panel.html' with help_template='portal/help/merge_picker.html' %}
+{% endif %}
+{% elif route == 'purge_requests' %}
+{% if user.is_superuser %}
+{% include 'portal/help/panel.html' with help_template='portal/help/purge_requests.html' %}
+{% endif %}
+{% endif %}
+{% endwith %}
+{% endif %}

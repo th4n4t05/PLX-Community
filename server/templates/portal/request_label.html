@@ -1,0 +1,1 @@
+{% load i18n %}{{ r.title }}{% if r.year %} ({{ r.year }}){% endif %}{% if r.season_number != None %} — {% translate "Saison" %} {{ r.season_number }}{% endif %}{% if r.episode_number != None %} · {% translate "Épisode" %} {{ r.episode_number }}{% endif %}

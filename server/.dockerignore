@@ -1,0 +1,11 @@
+.git
+.env
+.env.*
+__pycache__
+**/__pycache__
+*.sqlite3
+*.db
+*.tar
+*.zip
+reference
+docs

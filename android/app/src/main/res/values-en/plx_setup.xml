@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_intro">HTTPS address of your PLX server. Verify the domain with your administrator before entering your password.</string>
+    <string name="setup_save">Save and open PLX</string>
+    <string name="setup_confirm_title">Confirm server</string>
+    <string name="setup_confirm_body">Your credentials will only be sent to this server. To change instances, clear PLX Community app data in Android settings.</string>
+    <string name="setup_cancel">Cancel</string>
+    <string name="setup_confirm">Confirm</string>
+    <string name="setup_error">Unable to configure PLX</string>
+    <string name="setup_invalid_origin">A valid HTTPS address without a path or credentials is required</string>
+    <string name="creator_credit">Created by Anthony Pastore</string>
+</resources>

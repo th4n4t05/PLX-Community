@@ -1,0 +1,2784 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: PLX Community\n"
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Connexion impossible. Vérifie tes identifiants ou réessaie ultérieurement."
+msgstr "Login failed. Check your credentials or try again later."
+
+msgid "Nom d’utilisateur"
+msgstr "Username"
+
+msgid "Mot de passe"
+msgstr "Password"
+
+msgid "Rester connecté"
+msgstr "Stay signed in"
+
+msgid "Se connecter"
+msgstr "Sign in"
+
+msgid "Connexion"
+msgstr "Sign in"
+
+msgid "Aller au contenu"
+msgstr "Skip to content"
+
+msgid "Espace privé"
+msgstr "Private area"
+
+msgid "Navigation principale"
+msgstr "Main navigation"
+
+msgid "Navigation mobile"
+msgstr "Mobile navigation"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "PLX · Community 2.0-preview3 · espace privé"
+msgstr "PLX · Community 2.0-preview3 · private area"
+
+msgid "Conception : Anthony Pastore"
+msgstr "Created by Anthony Pastore"
+
+msgid "Accueil"
+msgstr "Home"
+
+msgid "Catalogue"
+msgstr "Catalogue"
+
+msgid "Nouveautés"
+msgstr "New additions"
+
+msgid "Suppressions"
+msgstr "Removed items"
+
+msgid "Historique"
+msgstr "History"
+
+msgid "Mes demandes"
+msgstr "My requests"
+
+msgid "Communauté"
+msgstr "Community"
+
+msgid "Notifications"
+msgstr "Notifications"
+
+msgid "Applications mobiles"
+msgstr "Mobile apps"
+
+msgid "Mon compte"
+msgstr "My account"
+
+msgid "Administration"
+msgstr "Administration"
+
+msgid "Déconnexion"
+msgstr "Sign out"
+
+msgid "Tu dois modifier ton mot de passe avant de poursuivre."
+msgstr "You must change your password before continuing."
+
+msgid "Identifiant :"
+msgstr "Username:"
+
+msgid "Double authentification active. Pour remplacer ton appareil ou tes codes de secours, utilise la procédure sécurisée depuis le serveur PLX."
+msgstr "Two-factor authentication is enabled. To replace your device or recovery codes, use the secure procedure on the PLX server."
+
+msgid "Personnalisation"
+msgstr "Personalization"
+
+msgid "Choisir mon avatar"
+msgstr "Choose my avatar"
+
+msgid "Modifier le mot de passe"
+msgstr "Change password"
+
+msgid "Enregistrer"
+msgstr "Save"
+
+msgid "Vérification de sécurité"
+msgstr "Security verification"
+
+msgid "Vérification temporairement indisponible. Réessaie ultérieurement."
+msgstr "Verification temporarily unavailable. Try again later."
+
+msgid "Vérification impossible."
+msgstr "Verification failed."
+
+msgid "Saisis le code à six chiffres de ton application d’authentification, ou un code de récupération à usage unique."
+msgstr "Enter the six-digit code from your authenticator app, or a single-use recovery code."
+
+msgid "Scanne ce QR code avec Google Authenticator, puis saisis le code à six chiffres."
+msgstr "Scan this QR code with Google Authenticator, then enter the six-digit code."
+
+msgid "QR code d’association confidentiel"
+msgstr "Confidential enrollment QR code"
+
+msgid "Première association : utilise le code d’association confidentiel généré depuis le serveur. Aucun accès administrateur n’est possible sans cette étape."
+msgstr "First enrollment: use the confidential enrollment code generated on the server. Administrator access requires this step."
+
+msgid "Code de vérification"
+msgstr "Verification code"
+
+msgid "Code d’association"
+msgstr "Enrollment code"
+
+msgid "Vérifier"
+msgstr "Verify"
+
+msgid "Annuler"
+msgstr "Cancel"
+
+msgid "Vérification"
+msgstr "Verification"
+
+msgid "Codes de récupération"
+msgstr "Recovery codes"
+
+msgid "À conserver hors du serveur et du téléphone, dans un emplacement sûr. Ces codes ne seront plus affichés. Chacun est utilisable une seule fois, après saisie du mot de passe."
+msgstr "Store these codes safely, away from the server and phone. They will not be displayed again. Each can be used once, after entering your password."
+
+msgid "Continuer"
+msgstr "Continue"
+
+msgid "Critères du nouveau mot de passe"
+msgstr "New password requirements"
+
+msgid "Ton nouveau mot de passe doit contenir :"
+msgstr "Your new password must contain:"
+
+msgid "8 caractères minimum"
+msgstr "At least 8 characters"
+
+msgid "Une majuscule"
+msgstr "An uppercase letter"
+
+msgid "Une minuscule"
+msgstr "A lowercase letter"
+
+msgid "Un chiffre"
+msgstr "A digit"
+
+msgid "Un caractère spécial (ponctuation ou symbole, hors espace)"
+msgstr "A special character (punctuation or symbol, excluding spaces)"
+
+msgid "Choisis un mot de passe unique, difficile à deviner. Les mots de passe courants ou trop proches de ton identifiant sont refusés."
+msgstr "Choose a unique, hard-to-guess password. Common passwords and passwords too similar to your username are rejected."
+
+msgid "Langue"
+msgstr "Language"
+
+msgid "Appliquer"
+msgstr "Apply"
+
+msgid "Accès interdit"
+msgstr "Access denied"
+
+msgid "La vérification de sécurité du formulaire a échoué. Reviens à la page de connexion et réessaie."
+msgstr "The form security check failed. Return to the login page and try again."
+
+msgid "Tu n’as pas les permissions nécessaires."
+msgstr "You do not have the required permissions."
+
+msgid "Retour"
+msgstr "Back"
+
+msgid "Clique de nouveau sur Aide pour refermer ce panneau."
+msgstr "Select Help again to close this panel."
+
+msgid "Aide"
+msgstr "Help"
+
+msgid "Aide — Mon compte"
+msgstr "Help — My account"
+
+msgid "Identifiant"
+msgstr "Username"
+
+msgid "C’est ton nom de connexion. Contacte la personne qui gère les comptes pour le modifier ou retrouver l’accès."
+msgstr "This is your login name. Contact the account administrator to change it or regain access."
+
+msgid "Mot de passe actuel"
+msgstr "Current password"
+
+msgid "Saisis ton mot de passe actuel si demandé, puis le nouveau et sa confirmation."
+msgstr "Enter your current password if requested, then your new password and confirmation."
+
+msgid "Nouveau mot de passe"
+msgstr "New password"
+
+msgid "Au moins 8 caractères, une majuscule, une minuscule, un chiffre et un caractère spécial. Évite les mots de passe courants ou proches de ton identifiant. Les coches t’aident à vérifier la composition."
+msgstr "At least 8 characters, one uppercase letter, one lowercase letter, one digit and one special character. Avoid common passwords or passwords similar to your username. The check marks help you verify the requirements."
+
+msgid "Afficher / masquer"
+msgstr "Show / hide"
+
+msgid "Le bouton permet de vérifier la saisie. Ne montre pas ton mot de passe à d’autres personnes. Clique sur Enregistrer pour appliquer le changement."
+msgstr "Use the button to check what you typed. Do not show your password to other people. Select Save to apply the change."
+
+msgid "Personnalise ton compte avec la bibliothèque, une image personnelle ou tes initiales."
+msgstr "Personalize your account using the avatar library, a personal image or your initials."
+
+msgid "Aide — Accueil"
+msgstr "Help — Home"
+
+msgid "Recherche rapide"
+msgstr "Quick search"
+
+msgid "Tape le nom d’un film, d’une série ou d’un acteur, puis clique sur Explorer. Tu seras dirigé vers le catalogue."
+msgstr "Type a film, show or actor name and select Explore to open the catalogue."
+
+msgid "Compteurs"
+msgstr "Counters"
+
+msgid "Ils indiquent les titres disponibles par catégorie. Les ajouts et retraits des sept derniers jours incluent aussi les saisons et épisodes."
+msgstr "These show available titles by category. Additions and removals in the last seven days also include seasons and episodes."
+
+msgid "Dernière synchronisation"
+msgstr "Last synchronization"
+
+msgid "Cette date indique la dernière mise à jour réussie depuis Plex. Les informations restent consultables si Plex est éteint."
+msgstr "This is the last successful update from Plex. The information remains available if Plex is offline."
+
+msgid "Rubriques"
+msgstr "Sections"
+
+msgid "Les liens ouvrent le catalogue, ton compte ou les demandes. PLX sert à consulter et demander des contenus, pas à les regarder."
+msgstr "The links open the catalogue, your account or requests. PLX is for browsing and requesting content, not watching it."
+
+msgid "Télécharge la version Android publiée ou suis le guide d’installation sur iPhone et iPad."
+msgstr "Download the published Android app or follow the installation guide for iPhone and iPad."
+
+msgid "PLX — Accueil"
+msgstr "PLX — Home"
+
+msgid "PLX · BIBLIOTHÈQUE"
+msgstr "PLX · LIBRARY"
+
+msgid "Bienvenue dans le catalogue Plex,"
+msgstr "Welcome to the Plex catalogue,"
+
+msgid "Explore le catalogue de la bibliothèque Plex, découvre les nouveautés et partage tes envies avec la communauté."
+msgstr "Explore the Plex library, discover new additions and share your requests with the community."
+
+msgid "Rechercher dans le catalogue"
+msgstr "Search the catalogue"
+
+msgid "Rechercher un film, une série, un acteur…"
+msgstr "Search for a film, TV show or actor…"
+
+msgid "Explorer"
+msgstr "Explore"
+
+msgid "Dernière synchronisation réussie :"
+msgstr "Last successful synchronization:"
+
+msgid "Le catalogue n'a pas encore été importé."
+msgstr "The catalogue has not been imported yet."
+
+msgid "PLX sur Android"
+msgstr "PLX on Android"
+
+msgid "Installe le catalogue privé sur ton téléphone ou ta tablette."
+msgstr "Install the private catalogue on your phone or tablet."
+
+msgid "Télécharger PLX pour Android"
+msgstr "Download PLX for Android"
+
+msgid "Aide à l’installation"
+msgstr "Installation help"
+
+msgid "Application Android"
+msgstr "Android app"
+
+msgid "PLX sur iPhone et iPad"
+msgstr "PLX on iPhone and iPad"
+
+msgid "Ajoute PLX à ton écran d’accueil, sans App Store."
+msgstr "Add PLX to your home screen, without the App Store."
+
+msgid "Installer PLX sur iPhone / iPad"
+msgstr "Install PLX on iPhone / iPad"
+
+msgid "Titres disponibles"
+msgstr "Available titles"
+
+msgid "Évolutions des 7 derniers jours"
+msgstr "Changes in the last 7 days"
+
+msgid "7 jours glissants"
+msgstr "Rolling 7 days"
+
+msgid "ajouts / retours"
+msgstr "additions / returns"
+
+msgid "Tous niveaux : titres, saisons et épisodes."
+msgstr "All levels: titles, seasons and episodes."
+
+msgid "Voir les nouveautés"
+msgstr "See new additions"
+
+msgid "Absences détectées lors des imports réussis."
+msgstr "Missing items detected during successful imports."
+
+msgid "Voir les suppressions"
+msgstr "See removed items"
+
+msgid "Derniers ajouts et retours"
+msgstr "Latest additions and returns"
+
+msgid "Aucun événement récent."
+msgstr "No recent events."
+
+msgid "Consulter l'historique"
+msgstr "View history"
+
+msgid "Disponible"
+msgstr "Available"
+
+msgid "Films, séries, animés et mangas."
+msgstr "Films, TV shows, anime and manga."
+
+msgid "Ouvrir le catalogue"
+msgstr "Open the catalogue"
+
+msgid "Connexion, mot de passe et session."
+msgstr "Login, password and session."
+
+msgid "Ouvrir mon compte"
+msgstr "Open my account"
+
+msgid "Demandes de contenus"
+msgstr "Content requests"
+
+msgid "Suivi personnel et communautaire. Votes communautaires et suivi des statuts."
+msgstr "Personal and community tracking. Community votes and status tracking."
+
+msgid "Films"
+msgstr "Films"
+
+msgid "Séries"
+msgstr "TV shows"
+
+msgid "Animés"
+msgstr "Anime"
+
+msgid "Mangas"
+msgstr "Manga"
+
+msgid "Ajout"
+msgstr "Addition"
+
+msgid "Retrait"
+msgstr "Removal"
+
+msgid "retiré"
+msgstr "removed"
+
+msgid "retrait"
+msgstr "removal"
+
+msgid "retraits"
+msgstr "removals"
+
+msgctxt "catalogue"
+msgid "Retour"
+msgstr "Return"
+
+msgid "Film"
+msgstr "Film"
+
+msgid "Série"
+msgstr "TV show"
+
+msgid "Saison"
+msgstr "Season"
+
+msgid "Épisode"
+msgstr "Episode"
+
+msgid "Date Plex"
+msgstr "Plex date"
+
+msgid "Détection PLX"
+msgstr "Detected by PLX"
+
+msgid "Date Plex — inventaire initial"
+msgstr "Plex date — initial inventory"
+
+msgid "Année inconnue"
+msgstr "Unknown year"
+
+msgid "Inconnu"
+msgstr "Unknown"
+
+msgid "inconnu"
+msgstr "unknown"
+
+msgid "Résumé non disponible."
+msgstr "Summary unavailable."
+
+msgid "Non renseignés"
+msgstr "Not specified"
+
+msgid "Non renseignée"
+msgstr "Not specified"
+
+msgid "7 derniers jours"
+msgstr "Last 7 days"
+
+msgid "7 jours précédents"
+msgstr "Previous 7 days"
+
+msgid "30 derniers jours"
+msgstr "Last 30 days"
+
+msgid "Tout l’historique"
+msgstr "All history"
+
+msgid "Période personnalisée"
+msgstr "Custom period"
+
+msgid "Indique deux dates valides, avec un début antérieur ou égal à la fin."
+msgstr "Enter two valid dates, with the start on or before the end."
+
+msgid "titre"
+msgstr "title"
+
+msgid "titres"
+msgstr "titles"
+
+msgid "épisode"
+msgstr "episode"
+
+msgid "épisodes"
+msgstr "episodes"
+
+msgid "événement"
+msgstr "event"
+
+msgid "événements"
+msgstr "events"
+
+msgid "Catégorie"
+msgstr "Category"
+
+msgid "Toutes"
+msgstr "All"
+
+msgid "Tous"
+msgstr "All"
+
+msgid "Tri"
+msgstr "Sort"
+
+msgid "Titre A-Z"
+msgstr "Title A-Z"
+
+msgid "Réinitialiser"
+msgstr "Reset"
+
+msgid "Pages"
+msgstr "Pages"
+
+msgid "Précédente"
+msgstr "Previous"
+
+msgid "Suivante"
+msgstr "Next"
+
+msgid "PLX — Catalogue"
+msgstr "PLX — Catalogue"
+
+msgid "CATALOGUE PRIVÉ · Community 2.0-preview3"
+msgstr "PRIVATE CATALOGUE · Community 2.0-preview3"
+
+msgid "Les données restent disponibles même si Plex est éteint."
+msgstr "Data remains available even when Plex is offline."
+
+msgid "Le premier import n'a pas encore été publié. Contacte l'administrateur."
+msgstr "The first import has not been published yet. Contact the administrator."
+
+msgid "Recherche titre ou acteur"
+msgstr "Search title or actor"
+
+msgid "Un titre, un acteur…"
+msgstr "A title, an actor…"
+
+msgid "Acteur"
+msgstr "Actor"
+
+msgid "Genre"
+msgstr "Genre"
+
+msgid "Année"
+msgstr "Year"
+
+msgid "Ajout Plex récent"
+msgstr "Recently added to Plex"
+
+msgid "Année décroissante"
+msgstr "Year descending"
+
+msgid "Rechercher"
+msgstr "Search"
+
+msgid "Éléments par page"
+msgstr "Items per page"
+
+msgid "Affichage du catalogue"
+msgstr "Catalogue display"
+
+msgid "▦ Grille"
+msgstr "▦ Grid"
+
+msgid "☰ Liste"
+msgstr "☰ List"
+
+msgid "Aucun résultat. Essaie un autre titre ou filtre."
+msgstr "No results. Try another title or filter."
+
+msgid "Titre"
+msgstr "Title"
+
+msgid "Genres"
+msgstr "Genres"
+
+msgid "Ajout Plex"
+msgstr "Added to Plex"
+
+msgid "Aucun résultat."
+msgstr "No results."
+
+msgid "← Catalogue"
+msgstr "← Catalogue"
+
+msgid "Ajout Plex :"
+msgstr "Added to Plex:"
+
+msgid "Présent dans le dernier catalogue valide"
+msgstr "Present in the last valid catalogue"
+
+msgid "Informations"
+msgstr "Information"
+
+msgid "Genres :"
+msgstr "Genres:"
+
+msgid "Distribution :"
+msgstr "Cast:"
+
+msgid "Saisons et épisodes disponibles"
+msgstr "Available seasons and episodes"
+
+msgid "Présence constatée dans Plex ; la complétude éditoriale de la série et des saisons n'est pas garantie."
+msgstr "Presence verified in Plex; completeness of the show and its seasons is not guaranteed."
+
+msgid "Aucun épisode présent."
+msgstr "No episodes present."
+
+msgid "Aucune saison présente."
+msgstr "No seasons present."
+
+msgid "Journal des ajouts, retraits et retours. Sélectionne une période pour consulter les événements conservés."
+msgstr "Log of additions, removals and returns. Select a period to view stored events."
+
+msgid "7 jours glissants (168 heures), jusqu'à maintenant."
+msgstr "Rolling 7 days (168 hours), up to now."
+
+msgid "Ajouts et retours, distingués par type de contenu."
+msgstr "Additions and returns, grouped by content type."
+
+msgid "Retraits détectés lors des synchronisations réussies."
+msgstr "Removals detected during successful synchronizations."
+
+msgid "Dernier catalogue valide :"
+msgstr "Last valid catalogue:"
+
+msgid "(fuseau horaire de l’instance). Les changements depuis cette date ne sont pas encore connus."
+msgstr "(instance time zone). Changes since then are not yet known."
+
+msgid "Aucun catalogue valide publié pour le moment."
+msgstr "No valid catalogue has been published yet."
+
+msgid "Historique enregistré depuis le premier import ; seules les dates Plex récentes vérifiables de l'inventaire initial ont été reprises. Un retrait indique une absence détectée, pas la date exacte de suppression du fichier."
+msgstr "History is recorded since the first import; only verifiable recent Plex dates from the initial inventory are included. A removal indicates detected absence, not the exact file deletion date."
+
+msgid "Titre du contenu ou de la série"
+msgstr "Content or show title"
+
+msgid "Type de contenu"
+msgstr "Content type"
+
+msgid "Événement"
+msgstr "Event"
+
+msgid "Période"
+msgstr "Period"
+
+msgid "Du (si personnalisée)"
+msgstr "From (custom period)"
+
+msgid "Au (inclus)"
+msgstr "To (inclusive)"
+
+msgid "Plus récents"
+msgstr "Newest first"
+
+msgid "Plus anciens"
+msgstr "Oldest first"
+
+msgid "Par type (après filtres) :"
+msgstr "By type (after filters):"
+
+msgid "Contenu"
+msgstr "Content"
+
+msgid "Catégorie / type"
+msgstr "Category / type"
+
+msgid "Date retenue"
+msgstr "Event date"
+
+msgid "Détection / constat"
+msgstr "Detection / observation"
+
+msgid "Détection"
+msgstr "Detection"
+
+msgid "Aucun événement pour cette sélection."
+msgstr "No events match this selection."
+
+msgid "Aide — Catalogue"
+msgstr "Help — Catalogue"
+
+msgid "Saisis quelques lettres ou un titre complet. Le champ Acteur permet de préciser la recherche."
+msgstr "Enter a few letters or a full title. Use the Actor field to refine your search."
+
+msgid "Catégorie, genre et année"
+msgstr "Category, genre and year"
+
+msgid "Sélectionne les critères qui t’intéressent. Tu peux les combiner ; laisse Toutes ou Tous pour ne pas filtrer."
+msgstr "Choose the criteria you want. Combine them as needed; select All to leave a criterion unfiltered."
+
+msgid "Choisis l’ordre alphabétique, les ajouts récents dans Plex ou les années de sortie décroissantes."
+msgstr "Choose alphabetical order, recent Plex additions or descending release year."
+
+msgid "Rechercher / Réinitialiser"
+msgstr "Search / Reset"
+
+msgid "Rechercher applique les critères ; Réinitialiser les efface."
+msgstr "Search applies the criteria; Reset clears them."
+
+msgid "Grille / Liste et éléments par page"
+msgstr "Grid / List and items per page"
+
+msgid "Choisis une présentation avec affiches ou un tableau, et 10, 20, 40, 50, 100 ou 150 titres par page. Ces deux préférences sont mémorisées pour ton compte."
+msgstr "Choose posters or a table, and 10, 20, 40, 50, 100 or 150 titles per page. Both preferences are saved for your account."
+
+msgid "Résultats et pages"
+msgstr "Results and pages"
+
+msgid "Clique sur un titre ou une affiche pour ouvrir sa fiche. Utilise Précédente ou Suivante pour parcourir les résultats."
+msgstr "Select a title or poster to open its details. Use Previous or Next to browse the results."
+
+msgid "Aide — Fiche du catalogue"
+msgstr "Help — Catalogue details"
+
+msgid "Retrouve le titre, l’année, le résumé, les genres et les acteurs quand Plex les fournit."
+msgstr "Find the title, year, summary, genres and cast when Plex provides them."
+
+msgid "Saisons et épisodes"
+msgstr "Seasons and episodes"
+
+msgid "Pour une série ou un manga, ouvre une saison pour afficher les épisodes présents. Une saison affichée n’est pas forcément complète."
+msgstr "For a show or manga, open a season to see available episodes. A listed season may not be complete."
+
+msgid "Affiche et disponibilité"
+msgstr "Poster and availability"
+
+msgid "Une affiche de remplacement peut apparaître si l’image est manquante. La fiche reflète le dernier catalogue synchronisé, pas l’état en direct du serveur de lecture."
+msgstr "A placeholder may appear if a poster is missing. Details reflect the last synchronized catalogue, not the media server's live state."
+
+msgid "Aide — Historique"
+msgstr "Help — History"
+
+msgid "Choisis les 7 derniers jours, les 7 jours précédents, 30 jours, tout l’historique ou une période personnalisée. Pour cette dernière, renseigne Du et Au ; le dernier jour est inclus."
+msgstr "Choose the last 7 days, previous 7 days, 30 days, all history or a custom period. For a custom period, enter From and To; the final day is included."
+
+msgid "Titre, catégorie, type et événement"
+msgstr "Title, category, type and event"
+
+msgid "Combine les filtres pour rechercher un ajout, un retrait ou un retour. Laisse Tous pour ne pas restreindre un critère."
+msgstr "Combine filters to find an addition, removal or return. Select All to leave a criterion unrestricted."
+
+msgid "Tri / Appliquer"
+msgstr "Sort / Apply"
+
+msgid "Choisis l’ordre des résultats puis Appliquer. Réinitialiser efface les filtres."
+msgstr "Select the result order and then Apply. Reset clears the filters."
+
+msgid "Date retenue et détection"
+msgstr "Event date and detection"
+
+msgid "La date retenue correspond à la date de l’événement, la détection à l’import qui l’a enregistré. L’historique peut contenir des événements sur des titres désormais absents."
+msgstr "The event date describes when the event occurred; detection is the import that recorded it. History may contain events for titles that are now absent."
+
+msgid "Aide — Nouveautés"
+msgstr "Help — New additions"
+
+msgid "Les ajouts et les retours détectés sur les sept derniers jours glissants (168 heures). Un retour est un contenu précédemment retiré puis retrouvé."
+msgstr "Additions and returns detected over the rolling last seven days (168 hours). A return is content that was removed and then found again."
+
+msgid "Titre, catégorie et type"
+msgstr "Title, category and type"
+
+msgid "Filtre par titre de film ou de série, catégorie, film, série, saison ou épisode."
+msgstr "Filter by film or show title, category, film, show, season or episode."
+
+msgid "Tri et résultats"
+msgstr "Sort and results"
+
+msgid "Choisis les événements les plus récents, les plus anciens ou l’ordre alphabétique. Clique sur Appliquer ; Réinitialiser efface les filtres."
+msgstr "Choose newest, oldest or alphabetical order. Select Apply; Reset clears the filters."
+
+msgid "Dates"
+msgstr "Dates"
+
+msgid "La date retenue est celle de Plex lorsqu’elle est fiable, sinon celle de détection. Les chiffres comptent aussi les saisons et épisodes."
+msgstr "The event date is the Plex date when reliable, otherwise the detection date. Counts include seasons and episodes."
+
+msgid "Aide — Suppressions"
+msgstr "Help — Removed items"
+
+msgid "Contenus dont l’absence a été constatée pendant un import réussi au cours des sept derniers jours glissants."
+msgstr "Content found missing during a successful import in the rolling last seven days."
+
+msgid "Recherche et filtres"
+msgstr "Search and filters"
+
+msgid "Saisis un titre ou choisis une catégorie et un type. Utilise Appliquer pour filtrer et Réinitialiser pour revenir à la liste complète."
+msgstr "Enter a title or select a category and type. Use Apply to filter and Reset to return to the full list."
+
+msgid "Date de retrait"
+msgstr "Removal date"
+
+msgid "Il s’agit du moment où PLX a constaté l’absence, pas nécessairement de l’heure de suppression du fichier. Une panne de Plex ne constitue pas un retrait."
+msgstr "This is when PLX detected the absence, not necessarily when the file was deleted. A Plex outage does not count as a removal."
+
+msgid "Consulter la suite"
+msgstr "View more"
+
+msgid "L’Historique permet de retrouver des événements plus anciens et les éventuels retours."
+msgstr "History contains older events and any later returns."
+
+msgid "En attente"
+msgstr "Pending"
+
+msgid "Acceptée"
+msgstr "Accepted"
+
+msgid "En cours de traitement"
+msgstr "Processing"
+
+msgid "Refusée"
+msgstr "Refused"
+
+msgid "Annulée"
+msgstr "Cancelled"
+
+msgid "Public"
+msgstr "Public"
+
+msgid "Privé — utilisateur concerné"
+msgstr "Private — relevant user"
+
+msgid "Administrateurs uniquement"
+msgstr "Administrators only"
+
+msgid "année inconnue"
+msgstr "unknown year"
+
+msgid "Aucune précision."
+msgstr "No details."
+
+msgid "Système"
+msgstr "System"
+
+msgid "demande(s)"
+msgstr "request(s)"
+
+msgid "personne(s) intéressée(s)"
+msgstr "interested user(s)"
+
+msgid "PLX — Demandes"
+msgstr "PLX — Requests"
+
+msgid "DEMANDES · Community 2.0-preview3"
+msgstr "REQUESTS · Community 2.0-preview3"
+
+msgid "Demandes de la communauté"
+msgstr "Community requests"
+
+msgid "Administration des demandes"
+msgstr "Request administration"
+
+msgid "Nouvelle demande"
+msgstr "New request"
+
+msgid "Nettoyer toutes les demandes terminées"
+msgstr "Clean up all completed requests"
+
+msgid "Correspondances potentielles"
+msgstr "Potential matches"
+
+msgid "Les intérêts sont anonymes entre utilisateurs. Un vote par compte ; le vote n’entraîne aucune acquisition ni acceptation automatique."
+msgstr "Interest is anonymous between users. One vote per account; voting does not trigger automatic acquisition or acceptance."
+
+msgid "Demandes créées ou rejointes, y compris ton historique après retrait d’intérêt."
+msgstr "Requests you created or joined, including your history after withdrawing interest."
+
+msgid "Type"
+msgstr "Type"
+
+msgid "Statut"
+msgstr "Status"
+
+msgid "Plus récentes"
+msgstr "Newest first"
+
+msgid "Popularité"
+msgstr "Popularity"
+
+msgid "Dernière modification"
+msgstr "Last updated"
+
+msgid "Titre A–Z"
+msgstr "Title A–Z"
+
+msgid "Filtrer"
+msgstr "Filter"
+
+msgid "Intérêts"
+msgstr "Interest"
+
+msgid "Date"
+msgstr "Date"
+
+msgid "Demandeur"
+msgstr "Requester"
+
+msgid "Mon intérêt"
+msgstr "My interest"
+
+msgid "Association :"
+msgstr "Joined:"
+
+msgid "Aucune demande."
+msgstr "No requests."
+
+msgid "PLX — Nouvelle demande"
+msgstr "PLX — New request"
+
+msgid "← Mes demandes"
+msgstr "← My requests"
+
+msgid "Le titre, la catégorie, le type, l’année et les numéros sont visibles par la communauté. Les précisions et le lien restent privés. Aucun téléchargement n’est déclenché."
+msgstr "Title, category, type, year and numbers are visible to the community. Details and the link remain private. No download is triggered."
+
+msgid "Vérification du catalogue et des demandes"
+msgstr "Check catalogue and requests"
+
+msgid "Une correspondance précise existe déjà dans le catalogue. Vérifie le contenu ci-dessous ; corrige le formulaire s’il s’agit d’un autre contenu."
+msgstr "An exact match already exists in the catalogue. Review the content below; correct the form if you mean something else."
+
+msgid "Correspondance possible : vérifie le contenu. Une série ou saison présente n’est pas nécessairement complète."
+msgstr "Possible match: check the content. An available show or season may not be complete."
+
+msgid "Aucune correspondance de titre trouvée dans le catalogue actuel. Les titres alternatifs inconnus peuvent échapper à la recherche."
+msgstr "No matching title found in the current catalogue. Unknown alternative titles may be missed."
+
+msgid "Demandes similaires"
+msgstr "Similar requests"
+
+msgid "Voir et rejoindre"
+msgstr "View and join"
+
+msgid "Consulter les demandes de la communauté"
+msgstr "View community requests"
+
+msgid "Tu peux rejoindre une demande existante."
+msgstr "You can join an existing request."
+
+msgid "Une demande équivalente est déjà ouverte. Si c’est un autre contenu, précise son année ou son titre distinct avant de vérifier de nouveau."
+msgstr "An equivalent request is already open. If you mean different content, specify its year or distinct title before checking again."
+
+msgid "Les informations ont changé ou la vérification a expiré. Confirme de nouveau après avoir lu ces résultats."
+msgstr "Information changed or the check expired. Confirm again after reviewing these results."
+
+msgid "En confirmant, tu indiques que le contenu demandé est distinct ou manque encore au catalogue."
+msgstr "By confirming, you indicate that the requested content is distinct or still missing from the catalogue."
+
+msgid "Confirmer et créer"
+msgstr "Confirm and create"
+
+msgid "Vérifier le catalogue et les demandes"
+msgstr "Check catalogue and requests"
+
+msgid "PLX — Détail de la demande"
+msgstr "PLX — Request details"
+
+msgid "← Administration des demandes"
+msgstr "← Request administration"
+
+msgid "← Communauté"
+msgstr "← Community"
+
+msgid "Identifiant de demande :"
+msgstr "Request ID:"
+
+msgid "Demandeur :"
+msgstr "Requester:"
+
+msgid "Créée le"
+msgstr "Created on"
+
+msgid "Première association :"
+msgstr "First joined:"
+
+msgid "Titre original :"
+msgstr "Original title:"
+
+msgid "Année :"
+msgstr "Year:"
+
+msgid "Saison :"
+msgstr "Season:"
+
+msgid "Épisode :"
+msgstr "Episode:"
+
+msgid "Marquée disponible le"
+msgstr "Marked available on"
+
+msgid "Consulter le contenu dans le catalogue"
+msgstr "View content in the catalogue"
+
+msgid "Le contenu associé n’est actuellement plus présent dans le catalogue."
+msgstr "The linked content is no longer present in the catalogue."
+
+msgid "Le lien vers le catalogue a été retiré après un changement des métadonnées Plex. Vérifie et réassocie le contenu si nécessaire. Le statut historique est conservé."
+msgstr "The catalogue link was removed after a Plex metadata change. Review and relink the content if needed. The historical status is retained."
+
+msgid "Demande fusionnée."
+msgstr "Merged request."
+
+msgid "Demande conservée"
+msgstr "Retained request"
+
+msgid "Précisions privées du créateur"
+msgstr "Creator's private details"
+
+msgid "Lien descriptif (texte uniquement) :"
+msgstr "Descriptive link (text only):"
+
+msgid "Commentaires"
+msgstr "Comments"
+
+msgid "message privé"
+msgstr "private message"
+
+msgid "Aucun commentaire."
+msgstr "No comments."
+
+msgid "Historique des statuts"
+msgstr "Status history"
+
+msgid "Utilisateurs associés (privé)"
+msgstr "Associated users (private)"
+
+msgid "Compte"
+msgstr "Account"
+
+msgid "Intérêt"
+msgstr "Interest"
+
+msgid "Association"
+msgstr "Joined"
+
+msgid "compte désactivé"
+msgstr "disabled account"
+
+msgid "Actif"
+msgstr "Active"
+
+msgid "Retiré"
+msgstr "Withdrawn"
+
+msgid "Aucun intérêt enregistré."
+msgstr "No interest recorded."
+
+msgid "Modifier le statut"
+msgstr "Change status"
+
+msgid "Rechercher et associer un contenu dans le catalogue"
+msgstr "Search and link catalogue content"
+
+msgid "Identifiant de fiche catalogue (facultatif)"
+msgstr "Catalogue item ID (optional)"
+
+msgid "Pour Disponible uniquement : identifiant numérique de la fiche film/série dans son URL. Efface ce champ pour un autre statut. Vérifie manuellement la complétude des séries/saisons."
+msgstr "For Available only: numeric ID of the film/show page in its URL. Clear this field for another status. Check show/season completeness manually."
+
+msgid "Enregistrer le statut"
+msgstr "Save status"
+
+msgid "Ajouter un commentaire"
+msgstr "Add a comment"
+
+msgid "Visibilité"
+msgstr "Visibility"
+
+msgid "Public — tous les utilisateurs"
+msgstr "Public — all users"
+
+msgid "Privé — un utilisateur concerné"
+msgstr "Private — one relevant user"
+
+msgid "Note administrative — administrateurs uniquement"
+msgstr "Admin note — administrators only"
+
+msgid "Destinataire (privé uniquement)"
+msgstr "Recipient (private only)"
+
+msgid "Aucun"
+msgstr "None"
+
+msgid "Commentaire"
+msgstr "Comment"
+
+msgid "Ne publie aucune identité ni donnée personnelle dans un commentaire public."
+msgstr "Do not publish identities or personal data in a public comment."
+
+msgid "Ajouter"
+msgstr "Add"
+
+msgid "Corriger le titre"
+msgstr "Correct title"
+
+msgid "Titre public"
+msgstr "Public title"
+
+msgid "Titre original (privé)"
+msgstr "Original title (private)"
+
+msgid "Corriger"
+msgstr "Correct"
+
+msgid "Fusionner un doublon"
+msgstr "Merge a duplicate"
+
+msgid "Rechercher la demande à conserver par titre"
+msgstr "Search for the request to retain by title"
+
+msgid "La demande actuelle sera annulée et archivée ; les intérêts actifs seront transférés sans doublon. Les commentaires privés restent sur leur demande d’origine."
+msgstr "The current request will be cancelled and archived; active interests will be transferred without duplicates. Private comments stay on their original request."
+
+msgid "Identifiant de la demande à conserver (voir sa fiche administrative)"
+msgstr "ID of the request to retain (see its admin page)"
+
+msgid "Je confirme qu’il s’agit du même contenu."
+msgstr "I confirm this is the same content."
+
+msgid "Fusionner"
+msgstr "Merge"
+
+msgid "Retirer mon intérêt"
+msgstr "Withdraw my interest"
+
+msgid "Ça m’intéresse aussi"
+msgstr "I am interested too"
+
+msgid "Intérêt retiré"
+msgstr "Interest withdrawn"
+
+msgid "Demande clôturée"
+msgstr "Request closed"
+
+msgid "PLX — Notifications"
+msgstr "PLX — Notifications"
+
+msgid "Les notifications sont privées et conservées jusqu’au nettoyage de la demande concernée."
+msgstr "Notifications are private and retained until the related request is cleaned up."
+
+msgid "Tout marquer comme lu"
+msgstr "Mark all as read"
+
+msgid "Lue"
+msgstr "Read"
+
+msgid "Non lue"
+msgstr "Unread"
+
+msgid "Marquer comme lue"
+msgstr "Mark as read"
+
+msgid "Aucune notification."
+msgstr "No notifications."
+
+msgid "Nouveau statut : En attente"
+msgstr "New status: Pending"
+
+msgid "Nouveau statut : Acceptée"
+msgstr "New status: Accepted"
+
+msgid "Nouveau statut : En cours de traitement"
+msgstr "New status: Processing"
+
+msgid "Nouveau statut : Disponible"
+msgstr "New status: Available"
+
+msgid "Nouveau statut : Refusée"
+msgstr "New status: Refused"
+
+msgid "Nouveau statut : Annulée"
+msgstr "New status: Cancelled"
+
+msgid "Nouveau commentaire privé de l’administration"
+msgstr "New private comment from administration"
+
+msgid "Une demande a été fusionnée avec celle-ci"
+msgstr "A request was merged into this one"
+
+msgid "Contenu demandé"
+msgstr "Requested content"
+
+msgid "Titre du film ou de la série"
+msgstr "Film or show title"
+
+msgid "Titre original (facultatif)"
+msgstr "Original title (optional)"
+
+msgid "Année de sortie du film ou de la série"
+msgstr "Film or show release year"
+
+msgid "Numéro de saison (0 pour les spéciaux)"
+msgstr "Season number (0 for specials)"
+
+msgid "Numéro d’épisode"
+msgstr "Episode number"
+
+msgid "Précisions privées (facultatif)"
+msgstr "Private details (optional)"
+
+msgid "Visibles uniquement par toi et les administrateurs."
+msgstr "Visible only to you and administrators."
+
+msgid "Lien descriptif privé (facultatif)"
+msgstr "Private descriptive link (optional)"
+
+msgid "Ce type de contenu ne correspond pas à cette catégorie."
+msgstr "This content type does not match the category."
+
+msgid "Indique le numéro de saison."
+msgstr "Enter the season number."
+
+msgid "Indique le numéro d’épisode."
+msgstr "Enter the episode number."
+
+msgid "Laisse ce champ vide pour un film ou une série entière."
+msgstr "Leave this field empty for a film or entire show."
+
+msgid "Laisse ce champ vide sauf pour un épisode."
+msgstr "Leave this field empty unless requesting an episode."
+
+msgid "Identifiant de la fiche catalogue (facultatif, pour Disponible)"
+msgstr "Catalogue item ID (optional, for Available)"
+
+msgid "Utilisateur destinataire (privé uniquement)"
+msgstr "Recipient user (private only)"
+
+msgid "Identifiant de la demande à conserver"
+msgstr "ID of the request to retain"
+
+msgid "Je confirme qu’il s’agit du même contenu et souhaite fusionner les intérêts."
+msgstr "I confirm this is the same content and want to merge the interests."
+
+msgid "Commentaire ou visibilité invalide."
+msgstr "Invalid comment or visibility."
+
+msgid "Choisis un destinataire lié à cette demande."
+msgstr "Choose a recipient associated with this request."
+
+msgid "Un destinataire est réservé aux commentaires privés."
+msgstr "Recipients are only used for private comments."
+
+msgid "Demande fusionnée : modifier la demande conservée."
+msgstr "Merged request: edit the retained request."
+
+msgid "Impossible de rouvrir sans intérêt actif. Créer une nouvelle demande si nécessaire."
+msgstr "Cannot reopen without active interest. Create a new request if needed."
+
+msgid "Une demande équivalente est déjà ouverte."
+msgstr "An equivalent request is already open."
+
+msgid "Le lien catalogue est réservé au statut Disponible."
+msgstr "Catalogue links require Available status."
+
+msgid "Fiche catalogue absente ou incompatible avec la catégorie et le niveau demandés."
+msgstr "Catalogue item missing or incompatible with the requested category and level."
+
+msgid "Titre ou année invalide."
+msgstr "Invalid title or year."
+
+msgid "Une demande équivalente existe : utiliser la fusion après vérification."
+msgstr "An equivalent request exists: use merge after checking."
+
+msgid "Fusion réservée à deux demandes ouvertes distinctes de même catégorie, niveau, numéros et années compatibles."
+msgstr "Merging requires two distinct open requests with compatible category, level, numbers and years."
+
+msgid "Jamais"
+msgstr "Never"
+
+msgid "Aucune"
+msgstr "None"
+
+msgid "Non confirmée"
+msgstr "Not confirmed"
+
+msgid "Créer un compte"
+msgstr "Create account"
+
+msgid "Modifier le compte"
+msgstr "Edit account"
+
+msgid "Réinitialiser et réactiver"
+msgstr "Reset and reactivate"
+
+msgid "Réinitialiser le mot de passe"
+msgstr "Reset password"
+
+msgid "films"
+msgstr "Films"
+
+msgid "series"
+msgstr "TV shows"
+
+msgid "anime"
+msgstr "Anime"
+
+msgid "manga"
+msgstr "Manga"
+
+msgid "queued"
+msgstr "Queued"
+
+msgid "running"
+msgstr "Running"
+
+msgid "success"
+msgstr "Success"
+
+msgid "failed"
+msgstr "Failed"
+
+msgid "Catalogue publié intégralement."
+msgstr "Catalogue fully published."
+
+msgid "Synchronisation interrompue ; catalogue précédent conservé."
+msgstr "Synchronization interrupted; previous catalogue preserved."
+
+msgid "Incident base ; vérifier le journal et relancer."
+msgstr "Database incident; review logs and retry."
+
+msgid "PLX — Administration"
+msgstr "PLX — Administration"
+
+msgid "GESTION DES ACCÈS · Community 2.0-preview3"
+msgstr "ACCESS MANAGEMENT · Community 2.0-preview3"
+
+msgid "Configuration et état de l’instance"
+msgstr "Instance configuration and status"
+
+msgid "Versions Android"
+msgstr "Android releases"
+
+msgid "Les comptes sont privés. Seuls les administrateurs accèdent à cette page. Un compte désactivé reste archivé."
+msgstr "Accounts are private. Only administrators can access this page. Disabled accounts remain archived."
+
+msgid "Catalogue et synchronisation Plex"
+msgstr "Catalogue and Plex synchronization"
+
+msgid "Gestion des avatars"
+msgstr "Avatar management"
+
+msgid "Sauvegarde quotidienne SQLite"
+msgstr "Daily SQLite backup"
+
+msgid "Dernière sauvegarde réussie :"
+msgstr "Last successful backup:"
+
+msgid "Vérification nécessaire : dernière tentative en échec ou sauvegarde ancienne."
+msgstr "Review required: the last attempt failed or the backup is old."
+
+msgid "Sauvegarde récente vérifiée."
+msgstr "Recent backup verified."
+
+msgid "Aucune sauvegarde automatique confirmée. Vérifier le service de sauvegarde sur Debian."
+msgstr "No automatic backup confirmed. Check the backup service on the Linux host."
+
+msgid "Rétention automatique : 30 jours. Les sauvegardes de mise à jour sont conservées séparément. Une copie externe reste nécessaire."
+msgstr "Automatic retention: 30 days. Update backups are stored separately. An external copy is still required."
+
+msgid "Utilisateurs"
+msgstr "Users"
+
+msgid "Rôle"
+msgstr "Role"
+
+msgid "Échecs / TOTP"
+msgstr "Failures / TOTP"
+
+msgid "Dernière connexion"
+msgstr "Last sign-in"
+
+msgid "Actions"
+msgstr "Actions"
+
+msgid "(toi)"
+msgstr "(you)"
+
+msgid "Administrateur"
+msgstr "Administrator"
+
+msgid "Utilisateur"
+msgstr "User"
+
+msgid "Bloqué — sécurité"
+msgstr "Blocked — security"
+
+msgid "Désactivé manuellement"
+msgstr "Manually disabled"
+
+msgid "Mot de passe bloqué (10 min)"
+msgstr "Password locked (10 min)"
+
+msgid "TOTP bloqué (10 min)"
+msgstr "TOTP locked (10 min)"
+
+msgid "à associer"
+msgstr "Enrollment required"
+
+msgid "Modifier"
+msgstr "Edit"
+
+msgid "Désactiver"
+msgstr "Disable"
+
+msgid "Activer"
+msgstr "Enable"
+
+msgid "Révoquer les sessions"
+msgstr "Revoke sessions"
+
+msgid "Réinitialiser l’avatar"
+msgstr "Reset avatar"
+
+msgid "Modifier un identifiant ou un rôle, réinitialiser un mot de passe et changer le statut révoquent les sessions du compte concerné. La réinitialisation d’un avatar ne révoque pas les sessions. Les actions de sécurité sur ton propre compte sont protégées."
+msgstr "Editing a username or role, resetting a password or changing status revokes the affected account's sessions. Resetting an avatar does not revoke sessions. Security actions on your own account are protected."
+
+msgid "Journal administratif — 50 dernières actions"
+msgstr "Admin log — last 50 actions"
+
+msgid "Origine"
+msgstr "Source"
+
+msgid "Compte ou avatar concerné"
+msgstr "Affected account or avatar"
+
+msgid "Action"
+msgstr "Action"
+
+msgid "Aucune action enregistrée."
+msgstr "No recorded actions."
+
+msgid "← Retour aux utilisateurs"
+msgstr "← Back to users"
+
+msgid "Compte :"
+msgstr "Account:"
+
+msgid "L’ancien mot de passe est inutilisable. Le nouveau mot de passe temporaire sera obligatoirement changé à la prochaine connexion."
+msgstr "The old password cannot be used. The temporary password must be changed at the next sign-in."
+
+msgid "PLX — Configuration de l’instance"
+msgstr "PLX — Instance configuration"
+
+msgid "Ce tableau de bord est réservé aux administrateurs. Les paramètres sensibles sont gérés depuis le terminal du serveur. Aucun jeton ni secret n’est affiché. La sélection des bibliothèques est protégée après le premier import."
+msgstr "This dashboard is restricted to administrators. Sensitive settings are managed from the server terminal. No token or secret is displayed. Library selection is protected after the first import."
+
+msgid "Fuseau horaire :"
+msgstr "Time zone:"
+
+msgid "Mode :"
+msgstr "Mode:"
+
+msgid "HTTPS via proxy de confiance"
+msgstr "HTTPS through trusted proxy"
+
+msgid "local uniquement"
+msgstr "local only"
+
+msgid "API mobile :"
+msgstr "Mobile API:"
+
+msgid "active"
+msgstr "enabled"
+
+msgid "inactive"
+msgstr "disabled"
+
+msgid "Catalogue Plex"
+msgstr "Plex catalogue"
+
+msgid "Identifiants Plex :"
+msgstr "Plex IDs:"
+
+msgid "Aucune sélection valide."
+msgstr "No valid selection."
+
+msgid "Dernière publication :"
+msgstr "Last publication:"
+
+msgid "Dernier traitement :"
+msgstr "Last job:"
+
+msgid "Planification :"
+msgstr "Schedule:"
+
+msgid "valeur initiale : 60 min"
+msgstr "initial value: 60 min"
+
+msgid "Fréquence (minutes)"
+msgstr "Frequency (minutes)"
+
+msgid "Synchronisation automatique"
+msgstr "Automatic synchronization"
+
+msgid "Synchroniser maintenant"
+msgstr "Synchronize now"
+
+msgid "Historique et diagnostics"
+msgstr "History and diagnostics"
+
+msgid "Maintenance"
+msgstr "Maintenance"
+
+msgid "Dernière sauvegarde signalée :"
+msgstr "Last reported backup:"
+
+msgid "Attention : sauvegarde en échec ou trop ancienne."
+msgstr "Warning: backup failed or is too old."
+
+msgid "La sauvegarde SQLite quotidienne est automatique. La copie externe et la restauration doivent être pilotées depuis le serveur. Ne pas modifier les fichiers SQLite à la main."
+msgstr "Daily SQLite backup is automatic. External copies and restoration must be managed on the server. Do not edit SQLite files manually."
+
+msgid "Gestion des comptes et journal administratif"
+msgstr "Account management and admin log"
+
+msgid "PLX — Synchronisation"
+msgstr "PLX — Synchronization"
+
+msgid "← Administration"
+msgstr "← Administration"
+
+msgid "CATALOGUE · Community 2.0-preview3"
+msgstr "CATALOGUE · Community 2.0-preview3"
+
+msgid "Synchronisation Plex"
+msgstr "Plex synchronization"
+
+msgid "Import en lecture seule. Aucun changement dans Plex. Synchronisation manuelle ou automatique."
+msgstr "Read-only import. No changes to Plex. Manual or automatic synchronization."
+
+msgid "Dernier catalogue valide"
+msgstr "Last valid catalogue"
+
+msgid "Nombre"
+msgstr "Count"
+
+msgid "Aucun import réussi pour le moment."
+msgstr "No successful import yet."
+
+msgid "Anomalies de synchronisation"
+msgstr "Synchronization conflicts"
+
+msgid "anomalie(s) en attente ou validée(s) mais non appliquée(s)."
+msgstr "conflict(s) pending or approved but not applied."
+
+msgid "Gérer les anomalies Plex"
+msgstr "Manage Plex conflicts"
+
+msgid "Affiches locales"
+msgstr "Local posters"
+
+msgid "affiches disponibles"
+msgstr "posters available"
+
+msgid "à collecter"
+msgstr "to collect"
+
+msgid "sans source connue."
+msgstr "without a known source."
+
+msgid "La première synchronisation V0.8 renseigne les sources. Le worker collecte les images progressivement lorsque Plex est disponible, en dehors des imports. Actualise cette page pour suivre leur disponibilité. Une affiche absente ne bloque jamais le catalogue."
+msgstr "The first V0.8 synchronization records poster sources. The worker collects images progressively while Plex is available, outside imports. Refresh this page to track availability. Missing posters never block the catalogue."
+
+msgid "Planification automatique"
+msgstr "Automatic scheduling"
+
+msgid "Activer la synchronisation automatique"
+msgstr "Enable automatic synchronization"
+
+msgid "Fréquence en minutes (15 à 1440)"
+msgstr "Frequency in minutes (15 to 1440)"
+
+msgid "Enregistrer la planification"
+msgstr "Save schedule"
+
+msgid "Prochaine échéance :"
+msgstr "Next scheduled run:"
+
+msgid "(hors synchronisation en cours)."
+msgstr "(excluding an ongoing synchronization)."
+
+msgid "Synchronisation manuelle"
+msgstr "Manual synchronization"
+
+msgid "Une synchronisation est en attente ou en cours. Actualise cette page pour suivre son état."
+msgstr "A synchronization is queued or running. Refresh this page to track its status."
+
+msgid "Le PC Plex doit être allumé. Le conteneur sync doit être démarré. En cas d'erreur, le dernier catalogue valide est conservé."
+msgstr "The Plex host must be running. The sync container must be started. On error, the last valid catalogue is preserved."
+
+msgid "Actualiser l'état"
+msgstr "Refresh status"
+
+msgid "Historique — 30 dernières synchronisations"
+msgstr "History — last 30 synchronizations"
+
+msgid "Demandée"
+msgstr "Requested"
+
+msgid "Par"
+msgstr "By"
+
+msgid "État"
+msgstr "State"
+
+msgid "Fin"
+msgstr "End"
+
+msgid "Ajouts / retraits (tous niveaux)"
+msgstr "Additions / removals (all levels)"
+
+msgid "Diagnostic"
+msgstr "Diagnostics"
+
+msgid "Réussie"
+msgstr "Successful"
+
+msgid "Échec"
+msgstr "Failed"
+
+msgid "En cours"
+msgstr "Running"
+
+msgid "Aucune synchronisation."
+msgstr "No synchronizations."
+
+msgid "PLX — Mon avatar"
+msgstr "PLX — My avatar"
+
+msgid "← Mon compte"
+msgstr "← My account"
+
+msgid "Mon avatar"
+msgstr "My avatar"
+
+msgid "Avatar actuel"
+msgstr "Current avatar"
+
+msgid "Bibliothèque"
+msgstr "Library"
+
+msgid "Image personnelle"
+msgstr "Personal image"
+
+msgid "Initiales"
+msgstr "Initials"
+
+msgid "Revenir aux initiales"
+msgstr "Use initials again"
+
+msgid "Choisir dans la bibliothèque"
+msgstr "Choose from the library"
+
+msgid "Sélectionné"
+msgstr "Selected"
+
+msgid "Aucun avatar disponible dans cette catégorie."
+msgstr "No avatar available in this category."
+
+msgid "Importer une image personnelle"
+msgstr "Upload a personal image"
+
+msgid "JPG, PNG ou WebP fixe, 2 Mo maximum. Recadrage centré en carré, 256 × 256 px. Visible uniquement par toi et les administrateurs."
+msgstr "JPG, PNG or still WebP, up to 2 MB. Centered square crop, 256 × 256 px. Visible only to you and administrators."
+
+msgid "Choisir une image"
+msgstr "Choose an image"
+
+msgid "Enregistrer l’image"
+msgstr "Save image"
+
+msgid "PLX — Gestion des avatars"
+msgstr "PLX — Avatar management"
+
+msgid "Ajouter à la bibliothèque"
+msgstr "Add to library"
+
+msgid "avatars. Jusqu’à"
+msgstr "avatars. Up to"
+
+msgid "images par import ; JPG, PNG ou WebP fixe, 2 Mo par fichier."
+msgstr "images per import; JPG, PNG or still WebP, 2 MB per file."
+
+msgid "Images"
+msgstr "Images"
+
+msgid "Nom (facultatif, import simple uniquement)"
+msgstr "Name (optional, single import only)"
+
+msgid "Catégorie (facultative)"
+msgstr "Category (optional)"
+
+msgid "Sans nom personnalisé, le nom de fichier sera utilisé. L’import multiple est indivisible : si une image est invalide, aucune n’est ajoutée."
+msgstr "Without a custom name, the filename is used. Batch import is atomic: if an image is invalid, none are added."
+
+msgid "Ajouter les images"
+msgstr "Add images"
+
+msgid "compte(s)"
+msgstr "account(s)"
+
+msgid "Désactivé"
+msgstr "Disabled"
+
+msgid "Modifier / gérer"
+msgstr "Edit / manage"
+
+msgid "Nom"
+msgstr "Name"
+
+msgid "Réactiver"
+msgstr "Reactivate"
+
+msgid "Confirmer la suppression définitive (les comptes concernés retrouvent leurs initiales)"
+msgstr "Confirm permanent deletion (affected accounts return to initials)"
+
+msgid "Supprimer"
+msgstr "Delete"
+
+msgid "Bibliothèque vide."
+msgstr "Empty library."
+
+msgid "Identifiant trop long."
+msgstr "Username too long."
+
+msgid "Cet identifiant existe déjà."
+msgstr "This username already exists."
+
+msgid "Mot de passe temporaire (8 caractères minimum)"
+msgstr "Temporary password (at least 8 characters)"
+
+msgid "Confirmation"
+msgstr "Confirmation"
+
+msgid "Imposer un changement à la prochaine connexion"
+msgstr "Require a change at next sign-in"
+
+msgid "Les mots de passe diffèrent."
+msgstr "Passwords do not match."
+
+msgid "Une majuscule minimum."
+msgstr "At least one uppercase letter."
+
+msgid "Une minuscule minimum."
+msgstr "At least one lowercase letter."
+
+msgid "Un chiffre minimum."
+msgstr "At least one digit."
+
+msgid "Un caractère spécial minimum (ponctuation ou symbole, hors espace)."
+msgstr "At least one special character (punctuation or symbol, excluding spaces)."
+
+msgid "Une majuscule, une minuscule, un chiffre et un caractère spécial (hors espace)."
+msgstr "One uppercase letter, one lowercase letter, one digit and one special character (excluding spaces)."
+
+msgid "Création"
+msgstr "Creation"
+
+msgid "Modification identité/rôle"
+msgstr "Identity/role change"
+
+msgid "Réinitialisation et réactivation"
+msgstr "Reset and reactivation"
+
+msgid "Réinitialisation mot de passe"
+msgstr "Password reset"
+
+msgid "Activation"
+msgstr "Activation"
+
+msgid "Désactivation"
+msgstr "Deactivation"
+
+msgid "Révocation des sessions"
+msgstr "Session revocation"
+
+msgid "Blocage sécurité utilisateur"
+msgstr "User security lock"
+
+msgid "Blocage admin mot de passe"
+msgstr "Admin password lock"
+
+msgid "Blocage admin TOTP"
+msgstr "Admin TOTP lock"
+
+msgid "Activation TOTP"
+msgstr "TOTP activation"
+
+msgid "Préparation TOTP depuis Debian"
+msgstr "Server TOTP preparation"
+
+msgid "Utilisation code de secours"
+msgstr "Recovery code used"
+
+msgid "Modification avatar"
+msgstr "Avatar edit"
+
+msgid "Activation avatar"
+msgstr "Avatar activation"
+
+msgid "Désactivation avatar"
+msgstr "Avatar deactivation"
+
+msgid "Suppression avatar"
+msgstr "Avatar deletion"
+
+msgid "Réinitialisation avatar"
+msgstr "Avatar reset"
+
+msgid "Sélectionne une seule image."
+msgstr "Select one image."
+
+msgid "Nom obligatoire (80 caractères maximum), catégorie : 60 caractères maximum."
+msgstr "Name required (up to 80 characters), category up to 60 characters."
+
+msgid "Le nom personnalisé est réservé à un import simple ; les imports multiples utilisent les noms de fichiers."
+msgstr "A custom name is only allowed for a single import; batch imports use filenames."
+
+msgid "Capacité de la bibliothèque atteinte."
+msgstr "Library capacity reached."
+
+msgid "Confirme la suppression définitive avant de poursuivre."
+msgstr "Confirm permanent deletion before continuing."
+
+msgid "Ancienne identité"
+msgstr "Previous identity"
+
+msgid "Nouvelle identité"
+msgstr "New identity"
+
+msgid "Absent"
+msgstr "Missing"
+
+msgid "Absents"
+msgstr "Missing"
+
+msgid "movie"
+msgstr "Film"
+
+msgid "show"
+msgstr "TV show"
+
+msgid "season"
+msgstr "Season"
+
+msgid "episode"
+msgstr "Episode"
+
+msgid "intérêt(s)"
+msgstr "interested user(s)"
+
+msgid "Version invalide."
+msgstr "Invalid version."
+
+msgid "Taille ou notes invalides (APK 30 Mio maximum)."
+msgstr "Invalid size or notes (APK up to 30 MiB)."
+
+msgid "Le numéro de version doit augmenter."
+msgstr "The version code must increase."
+
+msgid "APK trop grand."
+msgstr "APK too large."
+
+msgid "Taille incohérente."
+msgstr "Size mismatch."
+
+msgid "APK invalide."
+msgstr "Invalid APK."
+
+msgid "Sélectionne un APK."
+msgstr "Select an APK."
+
+msgid "Publication impossible."
+msgstr "Publication failed."
+
+msgid "PLX — Anomalies Plex"
+msgstr "PLX — Plex conflicts"
+
+msgid "← Synchronisation Plex"
+msgstr "← Plex synchronization"
+
+msgid "ADMINISTRATION · Community 2.0-preview3"
+msgstr "ADMINISTRATION · Community 2.0-preview3"
+
+msgid "Plex est la référence des métadonnées : titre, année, GUID et identifiants externes sont actualisés automatiquement. Seuls les changements structurels nécessitent une décision. Le dernier catalogue valide reste accessible en cas de blocage."
+msgstr "Plex is the metadata reference: title, year, GUID and external IDs are updated automatically. Only structural changes require a decision. The last valid catalogue remains accessible if synchronization is blocked."
+
+msgid "Anomalies à traiter"
+msgstr "Conflicts to resolve"
+
+msgid "Historique des anomalies et décisions"
+msgstr "Conflict and decision history"
+
+msgid "Synchronisation en attente ou en cours. Actualise avant de décider."
+msgstr "Synchronization queued or running. Refresh before deciding."
+
+msgid "Relancer la synchronisation"
+msgstr "Retry synchronization"
+
+msgid "Détecté le"
+msgstr "Detected on"
+
+msgid "Dernier constat"
+msgstr "Last observation"
+
+msgid "À vérifier"
+msgstr "Needs review"
+
+msgid "Correction autorisée — à appliquer"
+msgstr "Correction approved — pending application"
+
+msgid "Remplacement autorisé — à appliquer"
+msgstr "Replacement approved — pending application"
+
+msgid "Résolution appliquée"
+msgstr "Resolution applied"
+
+msgid "— métadonnées actualisées automatiquement"
+msgstr "— metadata updated automatically"
+
+msgid "— correction"
+msgstr "— correction"
+
+msgid "— remplacement"
+msgstr "— replacement"
+
+msgid "Obsolète — nouvelle situation"
+msgstr "Obsolete — new situation"
+
+msgid "Un remplacement retire"
+msgstr "A replacement removes"
+
+msgid "fiche(s) ancienne(s), y compris les descendants éventuels et les fiches déjà inactives. Les identifiants internes, les historiques et les anciens liens restent conservés ; les nouvelles fiches sont distinctes. La limite de 30 % reste applicable."
+msgstr "old item record(s), including descendants and already inactive records. Internal IDs, histories and old links are retained; new records are separate. The 30% limit still applies."
+
+msgid "Je confirme ma décision après comparaison des identités."
+msgstr "I confirm my decision after comparing the identities."
+
+msgid "Valider la correction des métadonnées"
+msgstr "Approve metadata correction"
+
+msgid "Structure modifiée : la correction simple est interdite. Vérifie Plex ou traite comme remplacement."
+msgstr "Structure changed: simple correction is not allowed. Check Plex or treat this as a replacement."
+
+msgid "Traiter comme un contenu différent"
+msgstr "Treat as different content"
+
+msgid "Retirer la validation"
+msgstr "Withdraw approval"
+
+msgid "Aucune anomalie"
+msgstr "No conflicts"
+
+msgid "à traiter"
+msgstr "to resolve"
+
+msgid "Type :"
+msgstr "Type:"
+
+msgid "Catégorie :"
+msgstr "Category:"
+
+msgid "Bibliothèque :"
+msgstr "Library:"
+
+msgid "Parent :"
+msgstr "Parent:"
+
+msgid "Identifiants externes :"
+msgstr "External IDs:"
+
+msgid "PLX — Correspondances"
+msgstr "PLX — Matches"
+
+msgid "Demandes ouvertes confrontées au dernier catalogue valide. La complétude des séries et saisons doit être vérifiée manuellement."
+msgstr "Open requests compared with the last valid catalogue. Show and season completeness must be checked manually."
+
+msgid "Aucune correspondance connue."
+msgstr "No known match."
+
+msgid "Vérifier et sélectionner un contenu"
+msgstr "Review and select content"
+
+msgid "Aucune demande ouverte."
+msgstr "No open requests."
+
+msgid "PLX — Sélection"
+msgstr "PLX — Selection"
+
+msgid "← Demande"
+msgstr "← Request"
+
+msgid "Associer au catalogue"
+msgstr "Link to catalogue"
+
+msgid "Demande actuelle :"
+msgstr "Current request:"
+
+msgid "Rechercher par titre"
+msgstr "Search by title"
+
+msgid "Jusqu’à 200 résultats. Affine le titre pour retrouver un contenu précis."
+msgstr "Up to 200 results. Refine the title to find specific content."
+
+msgid "Consulter la fiche"
+msgstr "View item details"
+
+msgid "Je confirme que le contenu demandé est disponible dans son intégralité."
+msgstr "I confirm the requested content is available in full."
+
+msgid "Associer et marquer disponible"
+msgstr "Link and mark available"
+
+msgid "Consulter la demande à conserver"
+msgstr "View the request to retain"
+
+msgid "Je confirme qu’il s’agit du même contenu. La demande actuelle sera annulée."
+msgstr "I confirm this is the same content. The current request will be cancelled."
+
+msgid "Fusionner vers cette demande"
+msgstr "Merge into this request"
+
+msgid "Aucun résultat compatible."
+msgstr "No compatible results."
+
+msgid "PLX — Nettoyage"
+msgstr "PLX — Cleanup"
+
+msgid "Nettoyage définitif des demandes terminées"
+msgstr "Permanent cleanup of completed requests"
+
+msgid "demande(s) supprimée(s) définitivement."
+msgstr "request(s) permanently deleted."
+
+msgid "demande(s) conservée(s)."
+msgstr "request(s) retained."
+
+msgid "Retour aux demandes"
+msgstr "Back to requests"
+
+msgid "Tous les utilisateurs sont concernés, indépendamment des filtres de la liste."
+msgstr "All users are affected, regardless of list filters."
+
+msgid "demandes à supprimer."
+msgstr "requests to delete."
+
+msgid "autres demandes conservées, dont celles en attente, acceptées et en cours de traitement."
+msgstr "other requests retained, including pending, accepted and processing requests."
+
+msgid "Les votes, commentaires, notifications et historiques de ces demandes seront également supprimés. Le catalogue Plex et son historique restent intacts. Aucun archivage. Les sauvegardes antérieures peuvent encore contenir ces données."
+msgstr "Votes, comments, notifications and histories of these requests will also be deleted. The Plex catalogue and its history remain intact. There is no archive. Older backups may still contain this data."
+
+msgid "Je confirme la suppression définitive pour tous les utilisateurs."
+msgstr "I confirm permanent deletion for all users."
+
+msgid "Supprimer définitivement"
+msgstr "Delete permanently"
+
+msgid "Aucune demande terminée à supprimer."
+msgstr "No completed requests to delete."
+
+msgid "PLX — Versions Android"
+msgstr "PLX — Android releases"
+
+msgid "◉ Aide — Versions Android"
+msgstr "◉ Help — Android releases"
+
+msgid "Publie seulement un APK compilé et signé avec la même clé que l'application déjà installée. Le code de version doit augmenter. L'application contrôle l'intégrité SHA-256, le nom du paquet, le code et la signature avant de proposer l'installation Android. Conserve l'APK signé et la clé hors du serveur. Aucun utilisateur ne sera forcé d'installer."
+msgstr "Publish only a compiled APK signed with the same key as the installed app. The version code must increase. The app checks SHA-256, package name, version code and signature before offering Android installation. Keep the signed APK and key off the server. No user is forced to install."
+
+msgid "Version disponible :"
+msgstr "Available version:"
+
+msgid "octets."
+msgstr "bytes."
+
+msgid "Retirer de la distribution"
+msgstr "Withdraw from distribution"
+
+msgid "Aucun APK publié."
+msgstr "No APK published."
+
+msgid "APK signé (30 Mio max.)"
+msgstr "Signed APK (up to 30 MiB)"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "Code de version"
+msgstr "Version code"
+
+msgid "Notes de version"
+msgstr "Release notes"
+
+msgid "Publier"
+msgstr "Publish"
+
+msgid "PLX — Applications mobiles"
+msgstr "PLX — Mobile apps"
+
+msgid "PLX pour Android"
+msgstr "PLX for Android"
+
+msgid "Le catalogue privé de ta bibliothèque Plex, directement sur ton téléphone ou ta tablette."
+msgstr "Your private Plex library catalogue, directly on your phone or tablet."
+
+msgid "Aucune version Android disponible actuellement. Réessaie plus tard."
+msgstr "No Android version is currently available. Try again later."
+
+msgid "Nouveautés de cette version"
+msgstr "What's new in this version"
+
+msgid "Installation sur Android"
+msgstr "Install on Android"
+
+msgid "Télécharge le fichier APK depuis ton appareil Android."
+msgstr "Download the APK on your Android device."
+
+msgid "Ouvre le fichier téléchargé et suis les instructions Android. Si nécessaire, autorise temporairement l’installation depuis ton navigateur ou ton gestionnaire de fichiers."
+msgstr "Open the downloaded file and follow Android's instructions. If necessary, temporarily allow installation from your browser or file manager."
+
+msgid "Ouvre PLX et connecte-toi avec ton compte habituel."
+msgstr "Open PLX and sign in with your usual account."
+
+msgid "Retire ensuite l’autorisation d’installation depuis cette source."
+msgstr "Then revoke permission to install from that source."
+
+msgid "Si tu utilises déjà une version signée de PLX, les mises à jour compatibles s’installent sans désinstallation. Les anciennes versions de développement ne sont pas compatibles avec la clé de distribution."
+msgstr "If you already use a signed PLX version, compatible updates install without uninstalling. Older development builds are not compatible with the distribution key."
+
+msgid "Android 8 ou supérieur. Installe uniquement les fichiers proposés par ton espace privé PLX."
+msgstr "Android 8 or later. Only install files offered by your private PLX space."
+
+msgid "PLX pour iPhone et iPad"
+msgstr "PLX for iPhone and iPad"
+
+msgid "Le même espace privé, installé sur ton écran d’accueil. Aucun téléchargement APK ni passage par l’App Store."
+msgstr "The same private area, installed on your home screen. No APK download or App Store required."
+
+msgid "Application Web installable · Connexion Internet requise."
+msgstr "Installable web app · Internet connection required."
+
+msgid "Installation sur iPhone / iPad"
+msgstr "Install on iPhone / iPad"
+
+msgid "Effectue ces étapes dans Safari, sur ton appareil Apple, après connexion à PLX :"
+msgstr "Follow these steps in Safari on your Apple device after signing in to PLX:"
+
+msgid "Appuie sur le bouton"
+msgstr "Tap the"
+
+msgid "Partager"
+msgstr "Share"
+
+msgid "de Safari (le carré avec une flèche vers le haut). Selon ta version, ouvre d’abord le menu ou « Plus »."
+msgstr "button in Safari (square with an upward arrow). Depending on your version, open the menu or More first."
+
+msgid "Choisis"
+msgstr "Choose"
+
+msgid "Sur l’écran d’accueil"
+msgstr "Add to Home Screen"
+
+msgid "ou « Ajouter à l’écran d’accueil »."
+msgstr "or the equivalent Home Screen option."
+
+msgid "Si l’option"
+msgstr "If the option"
+
+msgid "Ouvrir comme app web"
+msgstr "Open as Web App"
+
+msgid "est proposée, active-la. Garde le nom PLX, puis appuie sur"
+msgstr "is available, enable it. Keep the name PLX, then tap"
+
+msgid "Retourne sur l’écran d’accueil et ouvre PLX. Connecte-toi avec ton compte habituel si nécessaire."
+msgstr "Return to the home screen and open PLX. Sign in with your usual account if needed."
+
+msgid "Le bouton ci-dessus ouvre ce guide : iOS demande une confirmation manuelle dans Safari. Il ne peut pas installer PLX automatiquement."
+msgstr "The button above opens this guide: iOS requires manual confirmation in Safari. It cannot install PLX automatically."
+
+msgid "Les mises à jour sont disponibles directement depuis le serveur, sans réinstaller l’application. Le catalogue et les demandes restent sur le serveur PLX ; le mode hors connexion et les notifications push ne sont pas inclus dans cette version."
+msgstr "Updates are available directly from the server without reinstalling. The catalogue and requests stay on the PLX server; offline mode and push notifications are not included in this version."
+
+msgid "Si PLX est déjà installé, tu peux continuer à utiliser son icône. Ne supprime et ne recrée le raccourci que si l’icône ou le mode d’ouverture ne correspond pas à ce qui est attendu."
+msgstr "If PLX is already installed, you can continue using its icon. Only delete and recreate the shortcut if the icon or launch behavior is not as expected."
+
+msgid "Aide — Gestion des comptes"
+msgstr "Help — Account management"
+
+msgid "Créer / Modifier"
+msgstr "Create / Edit"
+
+msgid "Crée un identifiant et un mot de passe temporaire, ou modifie le rôle et l’identifiant d’un compte existant. Réserve les droits administrateur aux personnes autorisées."
+msgstr "Create a username and temporary password, or change the role and username of an existing account. Restrict administrator privileges to authorized people."
+
+msgid "État et échecs"
+msgstr "Status and failures"
+
+msgid "Un utilisateur bloqué après trois échecs doit être réinitialisé et réactivé. Pour un administrateur, le blocage est temporaire. TOTP indique l’état de la double authentification."
+msgstr "A user blocked after three failures must be reset and reactivated. For an administrator the lock is temporary. TOTP shows the two-factor authentication status."
+
+msgid "Mot de passe / Révoquer les sessions"
+msgstr "Password / Revoke sessions"
+
+msgid "Réinitialise le mot de passe si nécessaire ; révoquer les sessions déconnecte le compte concerné. Désactiver conserve son historique."
+msgstr "Reset the password if needed; revoking sessions signs out the affected account. Disabling preserves its history."
+
+msgid "Sauvegarde quotidienne"
+msgstr "Daily backup"
+
+msgid "Vérifie la dernière sauvegarde réussie et les alertes. La rétention est de 30 jours ; conserve aussi une copie externe chiffrée."
+msgstr "Check the last successful backup and alerts. Retention is 30 days; also keep an encrypted external copy."
+
+msgid "Autres rubriques et journal"
+msgstr "Other sections and log"
+
+msgid "Catalogue et synchronisation Plex permet de suivre les imports ; Demandes de contenus permet de gérer les demandes. Le journal affiche les 50 dernières actions sur les comptes."
+msgstr "Catalogue and Plex synchronization tracks imports; Content requests manages requests. The log shows the last 50 account actions."
+
+msgid "Ajoute ou gère les images proposées à tous. Réinitialiser l’avatar d’un compte le ramène à ses initiales."
+msgstr "Add or manage images offered to everyone. Resetting an account avatar returns it to initials."
+
+msgid "Aide — Gestion des avatars"
+msgstr "Help — Avatar management"
+
+msgid "Importe jusqu’à six images fixes à la fois. Chaque fichier doit être un JPG, PNG ou WebP de 2 Mo maximum. La bibliothèque peut contenir 250 avatars."
+msgstr "Import up to six still images at a time. Each must be a JPG, PNG or WebP of up to 2 MB. The library holds up to 250 avatars."
+
+msgid "Nom / catégorie"
+msgstr "Name / category"
+
+msgid "Le nom est obligatoire après import ; par défaut celui du fichier est utilisé. La catégorie sert de filtre pour les utilisateurs."
+msgstr "A name is required after import; the filename is used by default. Category is a filter for users."
+
+msgid "Retire l’avatar des nouveaux choix sans le retirer aux comptes qui l’utilisent déjà."
+msgstr "Remove the avatar from new selections without removing it from accounts already using it."
+
+msgid "Confirme la suppression : les comptes concernés retrouvent leurs initiales. Les anciennes sauvegardes peuvent encore contenir l’image."
+msgstr "Confirm deletion: affected accounts return to initials. Older backups may still contain the image."
+
+msgid "Comptes"
+msgstr "Accounts"
+
+msgid "Depuis Administration, tu peux réinitialiser l’avatar d’un utilisateur sans modifier son mot de passe ni ses sessions."
+msgstr "From Administration you can reset a user's avatar without changing their password or sessions."
+
+msgid "Aide — Mon avatar"
+msgstr "Help — My avatar"
+
+msgid "Il apparaît dans ton menu et sur ton compte. Tes initiales sont utilisées si tu n’as pas choisi d’image."
+msgstr "It appears in your menu and account. Your initials are used if you have not chosen an image."
+
+msgid "Filtre par catégorie puis clique sur une image pour l’adopter immédiatement."
+msgstr "Filter by category and select an image to adopt it immediately."
+
+msgid "Importer une image"
+msgstr "Import an image"
+
+msgid "Choisis une image JPG, PNG ou WebP fixe de 2 Mo maximum. Elle est recadrée au centre en carré et reste privée : toi et les administrateurs seulement."
+msgstr "Choose a still JPG, PNG or WebP image up to 2 MB. It is center-cropped to a square and remains private: only you and administrators can see it."
+
+msgid "Retire l’avatar choisi ou personnel. Tes demandes et votes restent anonymes dans la communauté."
+msgstr "Remove the selected or personal avatar. Your requests and votes remain anonymous in the community."
+
+msgid "Aide — Synchronisation Plex"
+msgstr "Help — Plex synchronization"
+
+msgid "Date et nombre de fiches publiées. Plex est le référentiel des métadonnées ; PLX ne modifie jamais Plex."
+msgstr "Date and number of published records. Plex is the metadata reference; PLX never changes Plex."
+
+msgid "Anomalies"
+msgstr "Conflicts"
+
+msgid "Les changements ordinaires de métadonnées sont acceptés automatiquement. Les anomalies structurelles doivent être vérifiées."
+msgstr "Ordinary metadata changes are accepted automatically. Structural conflicts must be reviewed."
+
+msgid "Le compteur indique les affiches disponibles, à collecter et sans source. La collecte se poursuit progressivement hors import."
+msgstr "The counter shows available posters, those to collect and those without a source. Collection continues progressively outside imports."
+
+msgid "Planification"
+msgstr "Schedule"
+
+msgid "Coche l’activation et saisis une fréquence entre 15 et 1440 minutes, puis Enregistrer. 60 minutes correspond à une heure."
+msgstr "Enable scheduling and enter a frequency from 15 to 1440 minutes, then select Save. 60 minutes is one hour."
+
+msgid "Lance un import manuel lorsque Plex est allumé. Actualiser l’état affiche l’avancement sans lancer un nouvel import."
+msgstr "Start a manual import while Plex is running. Refresh status shows progress without starting another import."
+
+msgid "Historique et diagnostic"
+msgstr "History and diagnostics"
+
+msgid "Consulte les 30 derniers imports. Un import en échec ne remplace pas le dernier catalogue valide. Une suppression massive reste bloquée."
+msgstr "Review the last 30 imports. A failed import does not replace the last valid catalogue. Mass removal remains blocked."
+
+msgid "Aide — Associer une fiche catalogue"
+msgstr "Help — Link a catalogue item"
+
+msgid "Recherche"
+msgstr "Search"
+
+msgid "Saisis un titre ou une partie du titre pour trouver une fiche compatible."
+msgstr "Enter a title or part of it to find a compatible record."
+
+msgid "Compare le titre, l’année et les saisons ou épisodes demandés."
+msgstr "Compare title, year and the requested seasons or episodes."
+
+msgid "Confirmer et associer"
+msgstr "Confirm and link"
+
+msgid "Coche la confirmation seulement si le contenu est disponible dans son intégralité. Le bouton associe la fiche et marque la demande disponible."
+msgstr "Select confirmation only if the content is available in full. The button links the record and marks the request available."
+
+msgid "Aide — Communauté"
+msgstr "Help — Community"
+
+msgid "Rejoins une demande ouverte au lieu de créer un doublon. Un vote par compte ; le nombre de personnes intéressées est visible, leurs noms ne le sont pas."
+msgstr "Join an open request instead of creating a duplicate. One vote per account; the number of interested people is visible, but their names are not."
+
+msgid "Retire ton vote si tu changes d’avis. La demande reste ouverte si d’autres personnes sont intéressées."
+msgstr "Withdraw your vote if you change your mind. The request remains open if others are interested."
+
+msgid "Filtres et popularité"
+msgstr "Filters and popularity"
+
+msgid "Recherche par titre, catégorie, type ou statut ; le tri Popularité permet de voir les demandes les plus soutenues."
+msgstr "Search by title, category, type or status; popularity sorting shows the most supported requests."
+
+msgid "Confidentialité"
+msgstr "Privacy"
+
+msgid "Les précisions et liens privés ne sont pas partagés avec la communauté. Les votes ne déclenchent ni téléchargement ni acceptation automatique."
+msgstr "Private details and links are not shared with the community. Votes do not trigger downloads or automatic acceptance."
+
+msgid "Aide — Créer un compte"
+msgstr "Help — Create account"
+
+msgid "Choisis un nom unique pour la connexion."
+msgstr "Choose a unique login name."
+
+msgid "Laisse les droits administrateur décochés pour un utilisateur ordinaire ; un administrateur doit configurer la double authentification."
+msgstr "Leave administrator privileges unchecked for a standard user; an administrator must configure two-factor authentication."
+
+msgid "Mot de passe et confirmation"
+msgstr "Password and confirmation"
+
+msgid "Saisis deux fois un mot de passe conforme aux cinq critères. Imposer un changement à la prochaine connexion permet de remettre un mot de passe temporaire."
+msgstr "Enter a password meeting all five requirements twice. Require a change at next sign-in lets you issue a temporary password."
+
+msgid "Crée le compte ; communique les identifiants par un canal privé."
+msgstr "Create the account; communicate credentials through a private channel."
+
+msgid "Aide — Nouvelle demande"
+msgstr "Help — New request"
+
+msgid "Catégorie et contenu demandé"
+msgstr "Category and requested content"
+
+msgid "Films ou Animés pour un film ; Séries ou Mangas pour une série entière, une saison ou un épisode."
+msgstr "Choose Films or Anime for a film; TV shows or Manga for an entire show, season or episode."
+
+msgid "Indique le titre de l’œuvre. Pour un épisode, saisis le titre de la série, pas celui de l’épisode."
+msgstr "Enter the work's title. For an episode, enter the show's title, not the episode title."
+
+msgid "Titre original et année"
+msgstr "Original title and year"
+
+msgid "Facultatifs mais utiles pour distinguer les homonymes. Indique l’année de sortie du film ou de la série si tu la connais."
+msgstr "Optional but useful for distinguishing works with the same title. Enter the film or show's release year if known."
+
+msgid "Numéro de saison et d’épisode"
+msgstr "Season and episode numbers"
+
+msgid "Laisse les deux vides pour un film ou une série entière. Pour une saison, saisis son numéro ; 0 désigne les spéciaux. Pour un épisode, saisis les deux numéros."
+msgstr "Leave both blank for a film or entire show. For a season, enter its number; 0 means specials. For an episode, enter both numbers."
+
+msgid "Précisions privées et lien descriptif"
+msgstr "Private details and descriptive link"
+
+msgid "Ajoute des précisions ou un lien HTTP/HTTPS vers une fiche descriptive. Ces champs sont facultatifs, visibles seulement par toi et les administrateurs. N’y mets pas de mot de passe."
+msgstr "Add details or an HTTP/HTTPS link to a descriptive page. These fields are optional and visible only to you and administrators. Do not enter a password."
+
+msgid "Vérifier puis confirmer"
+msgstr "Check and confirm"
+
+msgid "Clique sur Vérifier le catalogue et les demandes. Si une demande similaire existe, rejoins-la. Sinon, après vérification, confirme la création si le contenu manque réellement. La demande ne déclenche aucun téléchargement."
+msgstr "Select Check catalogue and requests. If a similar request exists, join it. Otherwise confirm creation after checking that the content is truly missing. A request does not trigger a download."
+
+msgid "Aide — Modifier un compte"
+msgstr "Help — Edit account"
+
+msgid "Identifiant et rôle"
+msgstr "Username and role"
+
+msgid "Modifie uniquement les informations nécessaires. Un changement de rôle ou d’identifiant révoque les sessions. Ne donne pas de droits administrateur sans nécessité."
+msgstr "Only change necessary information. Changing the role or username revokes sessions. Do not grant administrator privileges unnecessarily."
+
+msgid "Applique les modifications ; l’utilisateur devra éventuellement se reconnecter."
+msgstr "Apply changes; the user may need to sign in again."
+
+msgid "Aide — Fusionner des demandes"
+msgstr "Help — Merge requests"
+
+msgid "Trouve une demande ouverte correspondant à la même œuvre et au même type de contenu."
+msgstr "Find an open request for the same work and content type."
+
+msgid "Comparer"
+msgstr "Compare"
+
+msgid "Vérifie le titre, l’année et les numéros éventuels. Ne fusionne pas deux œuvres distinctes."
+msgstr "Check the title, year and any numbers. Do not merge two distinct works."
+
+msgid "Confirmer"
+msgstr "Confirm"
+
+msgid "La demande sélectionnée est conservée, l’actuelle est annulée et les intérêts actifs sont transférés sans doublon. Les commentaires privés restent sur leur demande d’origine."
+msgstr "The selected request is retained, the current one is cancelled, and active interests transfer without duplicates. Private comments remain on their original request."
+
+msgid "Aide — Applications mobiles"
+msgstr "Help — Mobile apps"
+
+msgid "Télécharger"
+msgstr "Download"
+
+msgid "Récupère la dernière version Android publiée par l’administrateur. Si aucune version n’est disponible, réessaie plus tard."
+msgstr "Get the latest Android version published by the administrator. If none is available, try again later."
+
+msgid "Installer"
+msgstr "Install"
+
+msgid "Ouvre le fichier téléchargé sur ton téléphone et suis les instructions Android. Ton identifiant et ton mot de passe PLX restent les mêmes."
+msgstr "Open the downloaded file on your phone and follow Android's instructions. Your PLX username and password stay the same."
+
+msgid "Mettre à jour"
+msgstr "Update"
+
+msgid "Lorsque l’application propose une version plus récente, confirme l’installation Android. Ton catalogue local et tes préférences sont normalement conservés."
+msgstr "When the app offers a newer version, confirm installation in Android. Your local catalogue and preferences are normally retained."
+
+msgid "iPhone et iPad"
+msgstr "iPhone and iPad"
+
+msgid "Le bouton Installer PLX ouvre le guide Safari. Utilise Partager, puis Sur l’écran d’accueil et Ouvrir comme app web si proposé. Tu peux être invité à te reconnecter lors de la première ouverture. Connexion Internet requise, aucune installation APK sur iOS."
+msgstr "The Install PLX button opens the Safari guide. Use Share, then Add to Home Screen and Open as Web App if offered. You may need to sign in again when first opening the app. Internet connection required; there is no APK installation on iOS."
+
+msgid "Aide — Détail d’une demande"
+msgstr "Help — Request details"
+
+msgid "Statut et historique"
+msgstr "Status and history"
+
+msgid "Lis l’état actuel, les dates et les changements. Disponible signifie que le contenu a été trouvé ou confirmé ; ouvre la fiche associée si elle est accessible."
+msgstr "Read the current status, dates and changes. Available means the content was found or confirmed; open the linked catalogue item if accessible."
+
+msgid "Rejoins une demande ouverte ou retire ton intérêt. Le nombre de votes ne garantit pas que la demande sera acceptée."
+msgstr "Join an open request or withdraw your interest. The number of votes does not guarantee acceptance."
+
+msgid "Les commentaires publics sont partagés ; les messages privés te sont réservés lorsqu’ils te concernent. Les précisions du créateur restent privées."
+msgstr "Public comments are shared; private messages are reserved for you when they concern you. The creator's private details remain private."
+
+msgid "Utilise le lien de retour vers Mes demandes ou Communauté pour retrouver la liste."
+msgstr "Use the link back to My requests or Community to find the list."
+
+msgid "Aide — Mes demandes"
+msgstr "Help — My requests"
+
+msgid "Demande un film, une série, une saison ou un épisode manquant. Vérifie d’abord le catalogue et les demandes similaires."
+msgstr "Request a missing film, show, season or episode. First check the catalogue and similar requests."
+
+msgid "Liste"
+msgstr "List"
+
+msgid "Elle contient tes demandes et celles que tu as rejointes, même après retrait de ton intérêt. Clique sur le titre pour voir les détails."
+msgstr "It contains your requests and requests you joined, even after withdrawing interest. Select the title to see details."
+
+msgid "Filtres"
+msgstr "Filters"
+
+msgid "Titre, catégorie, type, statut et tri permettent de retrouver une demande. Clique sur Filtrer."
+msgstr "Title, category, type, status and sorting help you find a request. Select Filter."
+
+msgid "Retire ton vote ; si plus personne ne souhaite une demande ouverte, elle est annulée. Cela n’efface pas immédiatement l’historique."
+msgstr "Withdraw your vote; if nobody remains interested in an open request, it is cancelled. This does not immediately erase its history."
+
+msgid "Statuts"
+msgstr "Statuses"
+
+msgid "En attente : à examiner ; Acceptée : retenue ; En cours de traitement : prise en charge ; Disponible : contenu trouvé ou confirmé ; Refusée : non retenue ; Annulée : demande clôturée sans suite."
+msgstr "Pending: awaiting review; Accepted: selected; Processing: being handled; Available: content found or confirmed; Refused: not selected; Cancelled: closed without further action."
+
+msgid "Aide — Notifications"
+msgstr "Help — Notifications"
+
+msgid "Messages"
+msgstr "Messages"
+
+msgid "Tu es informé des évolutions des demandes qui te concernent. Clique sur le titre pour ouvrir la demande."
+msgstr "You are informed of changes to requests that concern you. Select the title to open the request."
+
+msgid "Utilise le bouton individuel ou Tout marquer comme lu. Cela modifie uniquement l’état de lecture, pas la demande."
+msgstr "Use the individual button or Mark all as read. This only changes read status, not the request."
+
+msgid "Conservation"
+msgstr "Retention"
+
+msgid "Les notifications sont privées. Le nettoyage définitif d’une demande terminée supprime également ses notifications."
+msgstr "Notifications are private. Permanent cleanup of a completed request also removes its notifications."
+
+msgid "Aide — Nettoyage définitif"
+msgstr "Help — Permanent cleanup"
+
+msgid "Les demandes disponibles, refusées et annulées seront supprimées pour tous les utilisateurs, indépendamment des filtres."
+msgstr "Available, refused and cancelled requests will be deleted for all users, regardless of filters."
+
+msgid "Conséquences"
+msgstr "Consequences"
+
+msgid "Votes, commentaires, notifications et historiques de ces demandes sont aussi supprimés. Les demandes en attente, acceptées ou en cours de traitement et le catalogue restent intacts."
+msgstr "Votes, comments, notifications and histories of these requests are also deleted. Pending, accepted or processing requests and the catalogue remain intact."
+
+msgid "Vérifie les nombres et coche la confirmation seulement si tu acceptes cette suppression définitive. Aucun archivage dans PLX ; les sauvegardes antérieures peuvent contenir ces données."
+msgstr "Check the counts and select confirmation only if you accept permanent deletion. There is no archive in PLX; older backups may contain this data."
+
+msgid "Aide — Codes de récupération"
+msgstr "Help — Recovery codes"
+
+msgid "Codes de secours"
+msgstr "Recovery codes"
+
+msgid "Ils remplacent un code de vérification si tu perds l’accès à ton application d’authentification. Chaque code est utilisable une seule fois."
+msgstr "They replace a verification code if you lose access to your authenticator app. Each code can be used once."
+
+msgid "Garde-les hors du serveur et du téléphone, dans un endroit sûr. Ne les transmets à personne."
+msgstr "Store them safely away from the server and phone. Do not share them with anyone."
+
+msgid "Aide — Administration des demandes"
+msgstr "Help — Request administration"
+
+msgid "Filtres et tri"
+msgstr "Filters and sorting"
+
+msgid "Recherche les demandes par titre, catégorie, type ou statut. Le tri Popularité met en évidence les intérêts exprimés."
+msgstr "Search requests by title, category, type or status. Popularity sorting highlights expressed interest."
+
+msgid "Ouvrir une demande"
+msgstr "Open a request"
+
+msgid "Clique sur son titre pour modifier le statut, associer une fiche, ajouter un commentaire ou fusionner un doublon."
+msgstr "Select its title to change status, link a catalogue item, add a comment or merge a duplicate."
+
+msgid "Vérifie les rapprochements proposés, en particulier la complétude des séries et saisons."
+msgstr "Review suggested matches, particularly show and season completeness."
+
+msgid "Nettoyage définitif"
+msgstr "Permanent cleanup"
+
+msgid "Supprime les demandes terminées de tous les comptes, avec leurs votes, commentaires et notifications. Les demandes ouvertes et le catalogue restent intacts."
+msgstr "Delete completed requests from all accounts, including their votes, comments and notifications. Open requests and the catalogue remain intact."
+
+msgid "Aide — Gérer une demande"
+msgstr "Help — Manage a request"
+
+msgid "Statut et fiche catalogue"
+msgstr "Status and catalogue item"
+
+msgid "Choisis le statut. Pour Disponible, associe si possible une fiche via le sélecteur et vérifie la complétude du contenu demandé."
+msgstr "Choose the status. For Available, link a catalogue item where possible using the picker and check that all requested content is present."
+
+msgid "Commentaire et visibilité"
+msgstr "Comment and visibility"
+
+msgid "Public : tous les utilisateurs ; privé : choisis un destinataire concerné ; note administrative : administrateurs seulement. Saisis le texte puis Ajouter."
+msgstr "Public: all users; private: select the relevant recipient; admin note: administrators only. Enter text and select Add."
+
+msgid "Modifie le titre public, le titre original privé et l’année si nécessaire. Vérifie qu’il s’agit toujours de la même œuvre."
+msgstr "Change public title, private original title and year if needed. Confirm it is still the same work."
+
+msgid "Choisis la demande à conserver et confirme uniquement si les contenus sont identiques. Les intérêts actifs sont transférés sans doublon ; les commentaires privés restent sur leur demande d’origine."
+msgstr "Choose the request to retain and confirm only if content is identical. Active interests transfer without duplicates; private comments stay on the original request."
+
+msgid "Historique et utilisateurs associés"
+msgstr "History and associated users"
+
+msgid "Vérifie les décisions précédentes et les intérêts. Les noms et informations privées ne doivent pas être diffusés."
+msgstr "Review previous decisions and interests. Names and private information must not be shared."
+
+msgid "Aide — Réinitialiser un mot de passe"
+msgstr "Help — Reset password"
+
+msgid "Nouveau mot de passe et confirmation"
+msgstr "New password and confirmation"
+
+msgid "Saisis deux fois un mot de passe conforme. Les cinq critères de composition sont indiqués sous les champs."
+msgstr "Enter a compliant password twice. The five composition requirements appear below the fields."
+
+msgid "Imposer un changement"
+msgstr "Require a change"
+
+msgid "Laisse cette option cochée pour un mot de passe temporaire. La réinitialisation révoque les anciennes sessions et permet de réactiver un compte bloqué."
+msgstr "Leave this selected for a temporary password. Resetting revokes old sessions and can reactivate a blocked account."
+
+msgid "Applique le nouveau mot de passe. Transmets-le en privé ; ne réutilise pas celui d’un autre compte."
+msgstr "Apply the new password. Share it privately; do not reuse another account's password."
+
+msgid "Aide — Correspondances potentielles"
+msgstr "Help — Potential matches"
+
+msgid "Demandes ouvertes"
+msgstr "Open requests"
+
+msgid "Cette page propose des titres potentiellement présents dans le dernier catalogue valide."
+msgstr "This page suggests titles potentially present in the last valid catalogue."
+
+msgid "Vérifier et sélectionner"
+msgstr "Review and select"
+
+msgid "Ouvre la fiche candidate, compare le titre, l’année et les numéros. Vérifie la complétude des séries et saisons avant de marquer disponible."
+msgstr "Open the candidate item and compare title, year and numbers. Verify show and season completeness before marking available."
+
+msgid "Aucune correspondance"
+msgstr "No match"
+
+msgid "Laisse la demande ouverte si le contenu ne peut pas être confirmé."
+msgstr "Leave the request open if the content cannot be confirmed."
+
+msgid "Aide — Anomalies Plex"
+msgstr "Help — Plex conflicts"
+
+msgid "À traiter / Historique"
+msgstr "To resolve / History"
+
+msgid "Les changements de métadonnées ordinaires sont automatiques et les modifications d’identité sont journalisées. Les anomalies structurelles restent à traiter."
+msgstr "Ordinary metadata changes are automatic and identity changes are logged. Structural conflicts still need review."
+
+msgid "Comparer les identités"
+msgstr "Compare identities"
+
+msgid "Vérifie dans Plex le type, la bibliothèque et les relations entre série, saison et épisode avant de décider."
+msgstr "Check type, library and relationships between show, season and episode in Plex before deciding."
+
+msgid "À utiliser uniquement après confirmation d’un vrai remplacement ; les anciennes fiches et leur historique restent distincts. Une modification structurelle ne peut pas être validée comme simple correction."
+msgstr "Use only after confirming a real replacement; old records and their history remain separate. Structural changes cannot be approved as simple corrections."
+
+msgid "Retirer la validation / Relancer"
+msgstr "Withdraw approval / Retry"
+
+msgid "Tu peux retirer une autorisation non appliquée. Relance l’import après résolution ; le seuil de protection contre les suppressions massives reste en vigueur."
+msgstr "You can withdraw an approval that has not been applied. Retry the import after resolution; the mass-removal protection threshold remains in force."
+
+msgid "Taille de la requête non autorisée."
+msgstr "Request size is not allowed."
+
+msgid "Langue non autorisée."
+msgstr "Language is not allowed."
+
+msgid "Administrateur actif requis."
+msgstr "An active administrator is required."
+
+msgid "Nouveau mot de passe (8 caractères, majuscule, minuscule, chiffre et symbole) : "
+msgstr "New password (8 characters, uppercase, lowercase, digit and symbol): "
+
+msgid "Confirmation : "
+msgstr "Confirmation: "
+
+msgid "Mot de passe changé. TOTP conservé; anciennes sessions révoquées."
+msgstr "Password changed. TOTP preserved; previous sessions revoked."
+
+msgid "Avatar invalide dans la sauvegarde."
+msgstr "Invalid avatar in the backup."
+
+#, python-format
+msgid "Avatars vérifiés : %(count)d"
+msgstr "Avatars verified: %(count)d"
+
+#, python-format
+msgid "%(count)d session(s) révoquée(s)."
+msgstr "%(count)d session(s) revoked."
+
+msgid "Identifiant Plex absent ou invalide."
+msgstr "Missing or invalid Plex identifier."
+
+msgid "Nombre Plex absent ou invalide."
+msgstr "Missing or invalid Plex number."
+
+msgid "Nombre Plex hors limite."
+msgstr "Plex number out of range."
+
+msgid "Métadonnées Plex incohérentes."
+msgstr "Inconsistent Plex metadata."
+
+msgid "Adresse Plex invalide ou non configurée."
+msgstr "Invalid or unconfigured Plex address."
+
+msgid "Token Plex non configuré ou inaccessible."
+msgstr "Plex token is not configured or accessible."
+
+msgid "Format du token Plex invalide."
+msgstr "Invalid Plex token format."
+
+msgid "Durée maximale de synchronisation dépassée."
+msgstr "Synchronization time limit exceeded."
+
+msgid "Réponse Plex trop volumineuse."
+msgstr "Plex response is too large."
+
+msgid "Totaux Plex contradictoires."
+msgstr "Conflicting Plex totals."
+
+msgid "Offsets Plex contradictoires."
+msgstr "Conflicting Plex offsets."
+
+msgid "Accès Plex refusé : vérifier le token."
+msgstr "Plex access denied: check the token."
+
+msgid "Réponse HTTP Plex inattendue."
+msgstr "Unexpected Plex HTTP response."
+
+msgid "Plex inaccessible ou délai réseau dépassé."
+msgstr "Plex is unreachable or the network request timed out."
+
+msgid "Réponse JSON Plex invalide."
+msgstr "Invalid Plex JSON response."
+
+msgid "Page Plex incomplète."
+msgstr "Incomplete Plex page."
+
+msgid "Pagination Plex incohérente."
+msgstr "Inconsistent Plex pagination."
+
+msgid "Total de pagination Plex absent."
+msgstr "Missing Plex pagination total."
+
+msgid "Total Plex incohérent ou catalogue en cours de modification."
+msgstr "Inconsistent Plex total or catalogue currently changing."
+
+msgid "Doublon dans les pages Plex."
+msgstr "Duplicate in Plex pages."
+
+msgid "Liste des bibliothèques Plex invalide."
+msgstr "Invalid Plex library list."
+
+msgid "Sélection des bibliothèques invalide ou absente."
+msgstr "Missing or invalid library selection."
+
+msgid "Bibliothèque attendue absente, ambiguë ou de type différent."
+msgstr "Expected library is missing, ambiguous or of a different type."
+
+msgid "Identifiants de bibliothèques ambigus."
+msgstr "Ambiguous library identifiers."
+
+msgid "Identité serveur Plex invalide."
+msgstr "Invalid Plex server identity."
+
+msgid "Type de contenu Plex inattendu."
+msgstr "Unexpected Plex content type."
+
+msgid "Titre Plex absent."
+msgstr "Missing Plex title."
+
+msgid "Doublon global ou taille maximale atteinte."
+msgstr "Global duplicate or maximum size reached."
+
+msgid "Bibliothèque ou niveau de contenu vide : publication refusée."
+msgstr "Empty library or content level: publication refused."
+
+msgid "Saison ou épisode sans parent valide."
+msgstr "Season or episode without a valid parent."
+
+msgid "Numéro de saison incohérent."
+msgstr "Inconsistent season number."
+
+msgid "Nombre d’épisodes différent du nombre annoncé par Plex."
+msgstr "Episode count differs from the count reported by Plex."
+
+msgid "Serveur ou bibliothèques modifiés pendant la collecte."
+msgstr "Server or libraries changed during collection."
+
+msgid "Identité Plex ou bibliothèques changées : intervention nécessaire."
+msgstr "Plex identity or libraries changed: intervention required."
+
+msgid "Plus de 30 % de disparitions dans une catégorie/niveau : catalogue conservé."
+msgstr "More than 30% of items missing in a category or level: catalogue preserved."
+
+msgid "Plus de 30 % de disparitions ou remplacements : catalogue conservé."
+msgstr "More than 30% of items missing or replaced: catalogue preserved."
+
+msgid "Instantané vide : publication refusée."
+msgstr "Empty snapshot: publication refused."
+
+msgid "Erreur interne de collecte ou publication. Catalogue conservé."
+msgstr "Internal collection or publication error. Catalogue preserved."
+
+msgid "Fréquence : de 15 à 1440 minutes."
+msgstr "Frequency: 15 to 1440 minutes."
+
+msgid "Confirmation absente, expirée ou liste modifiée. Vérifie les nouveaux nombres."
+msgstr "Confirmation missing or expired, or list changed. Check the updated counts."
+
+msgid "Nouveau commentaire de l’administration"
+msgstr "New comment from the administration"
+
+msgid "Liste invalide."
+msgstr "Invalid list."
+
+msgid "Sélection des bibliothèques vérifiée."
+msgstr "Library selection verified."

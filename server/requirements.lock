@@ -1,0 +1,16 @@
+# Runtime Python dependencies resolved and audited in CI run #72.
+# Update as a reviewed set; rerun the full CI and vulnerability audit.
+Django==5.2.19
+Pillow==13.0.0
+argon2-cffi==25.1.0
+argon2-cffi-bindings==26.2.0
+asgiref==3.13.0
+cffi==2.1.1
+cryptography==50.0.0
+django-otp==1.7.5
+gunicorn==23.0.0
+packaging==26.4
+pycparser==3.12
+qrcode==8.2
+sqlparse==0.6.1
+whitenoise==6.12.0

@@ -1,0 +1,8 @@
+Django==5.2.19
+argon2-cffi>=23.1,<26
+whitenoise>=6.9,<7
+gunicorn>=23,<24
+django-otp>=1.6,<2
+cryptography==50.0.0
+qrcode>=8,<9
+Pillow==13.0.0

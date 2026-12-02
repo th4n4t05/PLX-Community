@@ -1,0 +1,120 @@
+name: Community preflight
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Test targeted secret and history audit
+        run: python3 server/scripts/test_git_history_audit.py
+      - name: Scan tracked paths and reachable Git objects without revealing values
+        run: python3 server/scripts/audit_git_history.py
+  server:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate pure Python configuration and backups
+        run: |
+          python3 server/scripts/test_configuration.py
+          python3 server/scripts/test_backup_local.py
+          python3 server/scripts/test_recovery_local.py
+          python3 server/scripts/test_public_audit_local.py
+          python3 server/scripts/test_localization.py
+      - name: Docker, Django tests and dependency audit
+        run: sh server/scripts/preflight.sh
+      - name: Inventory installed dependency metadata (no runtime data)
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p dependency-review
+          image=$(docker image inspect plx-community:2.0-preview3 --format '{{.Id}}')
+          docker run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges -i --entrypoint python "$image" - < server/scripts/dependency_inventory.py > dependency-review/python.json
+          python3 -m json.tool dependency-review/python.json > /dev/null
+          docker run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges --entrypoint dpkg-query "$image" -W > dependency-review/os-packages.txt
+          printf '%s\n' "$image" > dependency-review/IMAGE-ID.txt
+      - name: Disposable Compose integration with synthetic Plex
+        run: python3 server/scripts/ci_smoke.py
+  installer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Actual interactive fresh installation on disposable VM
+        run: python3 server/scripts/ci_installer.py
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.13'
+      - name: Install Android SDK 36
+        uses: android-actions/setup-android@40fd30fb8d7440372e1316f5d1809ec01dcd3699 # v4.0.1
+        with:
+          packages: 'platform-tools platforms;android-36 build-tools;36.0.0'
+      - name: Verify Kotlin logic and compile debug and unsigned release APKs
+        working-directory: android
+        run: gradle --no-daemon :logic-tests:check :app:assembleDebug :app:assembleRelease
+      - name: Inventory resolved Android release runtime dependencies
+        working-directory: android
+        shell: bash
+        run: |
+          set -euo pipefail
+          gradle --no-daemon :app:dependencies --configuration releaseRuntimeClasspath > release-runtime-dependencies.txt
+          if grep -Eq '(^|[[:space:]])FAILED($|[[:space:]])' release-runtime-dependencies.txt; then exit 1; fi
+      - name: Test pagination
+        run: python3 android/tests/test_pagination.py
+      - name: Validate French and English Android string resources
+        run: python3 android/tests/test_localization.py
+      - name: Verify debug APK signature and Community package identity
+        shell: bash
+        run: |
+          set -euo pipefail
+          apk=android/app/build/outputs/apk/debug/app-debug.apk
+          tools="${ANDROID_HOME:?}/build-tools/36.0.0"
+          "$tools/apksigner" verify --verbose --print-certs "$apk"
+          "$tools/aapt" dump badging "$apk" > /tmp/plx-apk-badging.txt
+          grep -Eq "^package: name='org\.plx\.community' versionCode='301' versionName='3\.0-preview2'" /tmp/plx-apk-badging.txt
+          grep -q '^application-debuggable' /tmp/plx-apk-badging.txt
+          cd "$(dirname "$apk")"
+          sha256sum app-debug.apk > APK-SHA256SUMS
+      - name: Verify unsigned release build identity and alignment
+        shell: bash
+        run: |
+          set -euo pipefail
+          apk=android/app/build/outputs/apk/release/app-release-unsigned.apk
+          tools="${ANDROID_HOME:?}/build-tools/36.0.0"
+          test -s "$apk"
+          "$tools/aapt" dump badging "$apk" > /tmp/plx-release-badging.txt
+          grep -Eq "^package: name='org\.plx\.community' versionCode='301' versionName='3\.0-preview2'" /tmp/plx-release-badging.txt
+          if grep -q '^application-debuggable' /tmp/plx-release-badging.txt; then exit 1; fi
+          "$tools/zipalign" -c -P 16 4 "$apk"
+          if "$tools/apksigner" verify "$apk"; then
+            echo 'Unexpected signature on unsigned release candidate'
+            exit 1
+          fi
+          cd "$(dirname "$apk")"
+          sha256sum app-release-unsigned.apk > UNSIGNED-SHA256SUMS

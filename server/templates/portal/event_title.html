@@ -1,0 +1,1 @@
+{% load i18n %}{% if event.kind == 'season' or event.kind == 'episode' %}<strong>{{ event.root_title }}</strong><br>{% translate "Saison" %} {{ event.season_number|default_if_none:'?' }}{% if event.kind == 'episode' %} · {% translate "Épisode" %} {{ event.episode_number|default_if_none:'?' }}{% endif %}<br>{{ event.title }}{% else %}<strong>{{ event.title }}</strong>{% endif %}

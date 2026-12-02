@@ -1,0 +1,12 @@
+{% load i18n %}<a href="{% url 'home' %}" {% if request.resolver_match.url_name == 'home' %}aria-current="page"{% endif %}>{% translate "Accueil" %}</a>
+<a href="{% url 'catalogue' %}" {% if request.resolver_match.url_name == 'catalogue' or request.resolver_match.url_name == 'catalog_detail' %}aria-current="page"{% endif %}>{% translate "Catalogue" %}</a>
+<a href="{% url 'new_items' %}" {% if request.resolver_match.url_name == 'new_items' %}aria-current="page"{% endif %}>{% translate "Nouveautés" %}</a>
+<a href="{% url 'removed_items' %}" {% if request.resolver_match.url_name == 'removed_items' %}aria-current="page"{% endif %}>{% translate "Suppressions" %}</a>
+<a href="{% url 'history' %}" {% if request.resolver_match.url_name == 'history' %}aria-current="page"{% endif %}>{% translate "Historique" %}</a>
+<a href="{% url 'my_requests' %}" {% if request.resolver_match.url_name == 'my_requests' %}aria-current="page"{% endif %}>{% translate "Mes demandes" %}</a>
+<a href="{% url 'community_requests' %}" {% if request.resolver_match.url_name == 'community_requests' %}aria-current="page"{% endif %}>{% translate "Communauté" %}</a>
+<a href="{% url 'notifications' %}" {% if request.resolver_match.url_name == 'notifications' %}aria-current="page"{% endif %}>{% translate "Notifications" %}{% if unread_notifications %} <span class="nav-count">{{ unread_notifications }}</span>{% endif %}</a>
+<a href="{% url 'mobile_apps' %}" {% if request.resolver_match.url_name == 'mobile_apps' %}aria-current="page"{% endif %}>{% translate "Applications mobiles" %}</a>
+<a href="{% url 'account' %}" {% if request.resolver_match.url_name == 'account' or request.resolver_match.url_name == 'avatars' %}aria-current="page"{% endif %} class="avatar-nav">{% include 'portal/avatar_badge.html' with avatar=own_avatar person=user only %}<span>{% translate "Mon compte" %}<br><small>{{ user.username }}</small></span></a>
+{% if user.is_superuser %}<a href="{% url 'administration' %}" {% if request.resolver_match.url_name == 'administration' %}aria-current="page"{% endif %}>{% translate "Administration" %}</a>{% endif %}
+<form method="post" action="{% url 'logout' %}">{% csrf_token %}<button class="secondary" type="submit">{% translate "Déconnexion" %}</button></form>

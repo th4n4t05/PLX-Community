@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="setup_intro">Adresse HTTPS de votre serveur PLX. Vérifiez le domaine auprès de votre administrateur avant de saisir votre mot de passe.</string>
+    <string name="setup_save">Enregistrer et ouvrir PLX</string>
+    <string name="setup_confirm_title">Confirmer le serveur</string>
+    <string name="setup_confirm_body">Les identifiants seront envoyés uniquement à ce serveur. Pour changer d’instance, effacez les données locales de PLX Community dans les paramètres Android.</string>
+    <string name="setup_cancel">Annuler</string>
+    <string name="setup_confirm">Confirmer</string>
+    <string name="setup_error">Configuration impossible</string>
+    <string name="setup_invalid_origin">Adresse HTTPS valide sans chemin ni identifiant requise</string>
+    <string name="creator_credit">Conception : Anthony Pastore</string>
+</resources>

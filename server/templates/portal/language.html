@@ -1,0 +1,7 @@
+{% load i18n %}{% get_current_language as LANGUAGE_CODE %}
+{% if not request.plx_android_locale %}
+<form method="post" action="{% url 'set_plx_language' %}" class="language-selector">
+{% csrf_token %}<label for="plx-language">{% translate "Langue" %}</label>
+<select id="plx-language" name="language"><option value="fr" lang="fr"{% if LANGUAGE_CODE == 'fr' %} selected{% endif %}>Français</option><option value="en" lang="en"{% if LANGUAGE_CODE == 'en' %} selected{% endif %}>English</option></select>
+<button class="secondary" type="submit">{% translate "Appliquer" %}</button></form>
+{% endif %}
