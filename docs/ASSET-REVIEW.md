@@ -14,7 +14,7 @@ Private candidate only. Presence in the source tree is not evidence of permissio
 - Record the creator, origin, licence/permission and attribution requirements of every image group, including derivative launcher sizes. Replace any asset without an established right of redistribution.
 - Review whether the PLX identity could be confused with Plex's identity, and review applicable Plex terms and marks. Do not claim endorsement or affiliation.
 - Review dependency licences and required notices for the exact distributed build, including Python, Android build/runtime dependencies and bundled assets. Version pins and vulnerability scanning are not a licence review.
-- Select a project source licence only with the creator's explicit choice; AUTHORS.md identifies the creator but is not a licence grant.
+- The creator selected PolyForm Noncommercial 1.0.0 for original project code. See LICENSE and NOTICE; this does not license uncleared third-party assets.
 - Keep the private candidate and all test artifacts private until the review and the other release gates are complete.
 
 No asset has been approved for public redistribution by this inventory. No legal conclusion is asserted.

@@ -16,7 +16,7 @@ Native catalogue, deltas, cached images, requests, votes, avatars and notificati
 - Standard and admin accounts (TOTP), authorization, revocation, offline expiry, catalogue, requests/votes, avatars, notifications, update rejection with wrong package/certificate. Test authentic signed update with higher version code.
 - Confirm no personal infrastructure reference is displayed or contacted.
 
-Creator: Anthony Pastore. Independent project, not affiliated with Plex. Public licence and publication not yet approved.
+Creator: Anthony Pastore. Independent project, not affiliated with Plex. Original project code is licensed under [PolyForm Noncommercial 1.0.0](../LICENSE); third-party rights and signed distribution remain separate.
 
 Offline cache acceptance now requires the same verified Django session, a successful synchronization within 24 hours, and a standard (non-admin) account at the last verification. Old caches without the new session fingerprint require online sync. Only a SHA-256 fingerprint is stored alongside cache metadata; the raw session is not copied into SQLite. A verified administrator profile never falls back to member offline access. Offline revocation cannot be immediate while disconnected, and device clock integrity and rooted-device resistance are not guaranteed. Physical acceptance remains required.
 

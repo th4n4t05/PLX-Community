@@ -37,3 +37,5 @@ Run #77 (internal CI record), commit f00d71f280bbdd9737c50227087c16021c114f0a, c
 Run #85 (internal CI record) passed all five jobs for commit 4f1110df36abea8c3528fbe15e574851413d6278, including 21 catalogue/cache JVM checks, 30 origin checks and APK v2 signature verification. The next candidate adds the unsigned non-debuggable release build. Do not mistake it for a signed distribution.
 
 Run #87 (internal CI record), commit bb469b75789d64e1e94606e6cdf9c2f4b55daf54, passed all five jobs including unsigned release APK validation and packaging. This is a private baseline suitable for device testing. No signed release or publication is authorized by CI alone. Subsequent dependency evidence collection is preparation for manual redistribution review.
+
+Project licensing decision: the creator approved PolyForm Noncommercial 1.0.0 for original PLX Community code and public source beta visibility. Third-party rights, signed distribution and physical acceptance remain separate.

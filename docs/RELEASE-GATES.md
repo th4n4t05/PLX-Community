@@ -1,6 +1,6 @@
 # Release gates / Conditions de publication
 
-This is a private development checklist, not evidence that the software is production-ready. No publication or licence grant until creator approval.
+This is a private development checklist, not evidence that the software is production-ready. Creator approved public source beta and PolyForm Noncommercial 1.0.0 for original code; outstanding third-party rights and release acceptance remain open.
 
 - [x] Independent source snapshot: domain, Plex origin, selected libraries and data root configurable; no known personal infrastructure references in the tested snapshot.
 - [x] Source-level configuration, backup, archive, HTTP audit, Android JVM, SQL pagination and asset checks locally performed. See validation report for exact scope.
@@ -15,9 +15,11 @@ This is a private development checklist, not evidence that the software is produ
 - [ ] Android: two distinct test instances, isolation after reset, login/TOTP, deltas, offline expiry, revocation, avatar and requests, update acceptance and rejection with incorrect signature/package. Dedicated Community release signing key remains offline.
 - [ ] iPhone/iPad real-device installation and session handling; authenticated icon/manifest behavior.
 - [ ] Complete French and English interface localization, docs and troubleshooting. Web/native translations implemented; bilingual installer and Android/WebView locale alignment passed CI (#51–54). Remaining diagnostic strings, linguistic/accessibility review and physical-device acceptance are open.
-- [ ] Review Plex terms and marks, logo and avatar asset rights, dependency licensing and project licence. Choose public licence only with creator consent.
+- [x] Creator approved PolyForm Noncommercial 1.0.0 for original project code.
+- [ ] Review Plex terms and marks, logo and avatar asset rights and dependency licensing.
 - [ ] Run independent secret/history scan, vulnerability review and security assessment. Decide supported platform matrix and recovery/upgrade procedure.
-- [ ] Creator explicitly approves public visibility, signed APK, images and tagged release.
+- [x] Creator approves public source beta visibility.
+- [ ] Signed APK, image redistribution rights and tagged release approval remain separate.
 
 Never upload a personal database, configuration, tokens, private keys or backups. The public source can carry the creator credit only; runtime instance details are not part of it.
 
@@ -29,7 +31,7 @@ Python direct/transitive versions resolved in #72 are now recorded in a lock fil
 
 Private candidate source packaging is now wired to run after all four preflight jobs pass on Community branch pushes. No release or tag is created. See [RC acceptance](RC-ACCEPTANCE.md) for the manual test matrix. Initial source packaging passed #75 (all five jobs green; private ZIP and debug APK artifacts confirmed). Combined candidate source/APK packaging, APK signature and identity checks are now wired into CI; runs #77/#78 passed, and the combined source/debug APK artifact was verified in the run #77 artifact listing.
 
-Asset inventory: [ASSET-REVIEW.md](ASSET-REVIEW.md). Provenance and redistribution rights remain unverified, and a public licence has not been selected.
+Asset inventory: [ASSET-REVIEW.md](ASSET-REVIEW.md). Provenance and redistribution rights remain unverified, and the project licence has been selected separately (see LICENSE).
 
 The external anonymous audit was expanded to 38 Web and 12 API GET routes, with stricter cache and HSTS checks. Runs #79/#80 passed. Actual external HTTPS and authenticated acceptance are still open. See [administrator guide](ADMIN-GUIDE.md).
 
@@ -41,4 +43,4 @@ Android offline lease now requires the fingerprint of the previously verified Dj
 
 Private unsigned Android release compilation and APK identity, non-debuggable and alignment checks added to CI. No release signing key is supplied or generated; signature and physical-device acceptance remain open. Runs #87/#88 passed, including unsigned release build identity, non-debuggable and alignment checks.
 
-Dependency review evidence collection added for Python installed licence metadata, OS package versions and Android release runtime dependency tree. New CI pending. Actual licence terms, notices and asset rights remain open; no project licence grant is made.
+Dependency review evidence collection added for Python installed licence metadata, OS package versions and Android release runtime dependency tree. New CI pending. Actual licence terms, notices and asset rights remain open; the approved project licence does not grant rights to third-party material.
